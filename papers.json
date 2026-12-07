@@ -673,6 +673,138 @@
       "data": "https://huggingface.co/datasets/afshinsadeghi/evidential-graph-reasoning-kgs",
       "project": "",
       "resourceNote": "代码和数据页面已核实；会议录用状态来自作者标注。"
+    },
+    {
+      "short": "DoubtMem",
+      "title": "DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction",
+      "org": "Wuhan University · Meituan",
+      "published": "2026-12-04",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "summary": "针对长期记忆抽取时引入无依据事实或将助手建议误记为用户偏好的问题，将写入、更新、拒绝分别建模为忠实性奖励轴，并使用来源核查和 Axis-GRPO 优化各操作。",
+      "insight": "HaluMem-Medium 上抽取 F1 75.80%、QA 正确率 68.00%、QA 幻觉率 11.83%；全局 GRPO 对应 QA 正确率 62.37%、幻觉率 17.97%。借鉴操作级信用分配与污染传播分析；忠实写入不保证真实记忆在当前任务中适用，单一基准限制外推。",
+      "url": "https://arxiv.org/abs/2612.06943",
+      "resourceNote": "原文作者单位及实验已核实；未找到独立可验证的代码或数据发布链接。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "CoEvo-RSI",
+      "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution",
+      "org": "University of Oxford · Technical University of Munich · Stanford University · MBZUAI · Carnegie Mellon University",
+      "published": "2026-12-04",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "search"
+      ],
+      "summary": "交替更新模型权重与可执行 Harness，根据另一组件更新引起的行为变化及经干预反馈校准的失败归因，为两者分配不同训练轨迹，缓解长程协同进化的性能饱和和退化。",
+      "insight": "在 40 轮、四个基准及统一 rollout 上限的对照下，最终平均成功率 50.1%，迭代 HELIX-A 为 45.6%，初始最佳人工 Harness 为 35.0%。借鉴反事实组件归因、长程学习曲线与峰值回撤；比较涉及标准化基线改造，训练成本与临床迁移仍需验证。",
+      "url": "https://arxiv.org/abs/2612.06756",
+      "resourceNote": "原文首页文字及 Table 1 已核实；未找到独立可验证的代码或数据发布链接。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "HSA",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "org": "Amazon",
+      "published": "2026-12-04",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "summary": "提出逐项扰动 Harness 配置的敏感性审计，先测量不改变配置时的重复运行波动，再联合观察任务成功率、工具路由、证据依据、失败复核及恢复能力。",
+      "insight": "SOP-Bench 评估 5 个模型家族的 11 个模型；30 个相似工具混入并打乱顺序时成功率最多下降 24 个百分点，短重查规则恢复暂时空结果造成损失的 57–70%。适合过程级评估和单因素干预；不同任务与模型的效应不一致。",
+      "url": "https://arxiv.org/abs/2612.06911",
+      "resourceNote": "作者声明接收后发布 HSA 代码；本次未核实公开代码或数据。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "SkillRSI",
+      "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+      "org": "Peking University · Wangxuan Institute of Computer Technology",
+      "published": "2026-12-04",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "medical"
+      ],
+      "summary": "将重复任务类型的成功技能轨迹离线编译为包含参数槽位及经验证规则的可复用 prefab，运行时仅进行路由、参数填充与执行，再将新轨迹反馈到编译过程。",
+      "insight": "六个评估设置中三种模型的平均分比各自最强基线高 8.9、14.0、18.2 分；ScienceWorld 的在线 token 从每次 99.2k 降至 33.3k，离线成本约四次执行收回。借鉴离线摊销、跨模型复用和迭代经验治理；依赖任务结构重复性，需关注错误路由及分布变化。",
+      "url": "https://arxiv.org/abs/2612.07398",
+      "resourceNote": "实验正文及附录 C.12 已核实；未找到独立可验证的代码或数据发布链接。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "EBM",
+      "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+      "org": "University of Wisconsin–Madison",
+      "published": "2026-12-04",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "summary": "以显式可修订的环境命题、状态和证据替代单纯积累经验摘要，通过命题提出、验证及求解模块跨任务维护信念，允许不确定假设保留待后续证据验证。",
+      "insight": "Database 环境三种骨干的平均累积奖励均居比较方法首位；Qwen3.8 下 EBM 为 25.16、最强对照 DC 为 21.76。Poker 表现存在波动且并非始终领先。借鉴未决记忆、来源验证及无原始历史的 replay 实验；仅两类共享潜在结构环境。",
+      "url": "https://arxiv.org/abs/2612.06712",
+      "resourceNote": "正文声明代码 https://github.com/JiaweiRen02/EBM，但本次独立访问未成功，code 留空；未核实数据链接。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "CareHarness",
+      "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
+      "org": "Hong Kong University of Science and Technology · Southeast University",
+      "published": "2026-12-02",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "summary": "将纵向患者历史组织为生物—心理—社会模型引导的状态，配合临床式检索动作及证据使用手册；EAR-RL 根据来源可追溯证据的效用向获取动作分配奖励。",
+      "insight": "MedMemoryBench 三种骨干相对最强同骨干外部基线提高 4.6–6.6 Macro 分，Qwen3-8B 最佳为 50.8 对 44.2；所有系统多跳临床推理分数低于 13/100。借鉴证据级奖励及时间适用性控制；不能证明真实临床效益。",
+      "url": "https://arxiv.org/abs/2612.03330",
+      "resourceNote": "近七天回溯；原文作者单位和结果已核实；未找到独立可验证的代码或数据发布链接。",
+      "recommended": "2026-12-07",
+      "status": "arXiv 预印本 v1；未核实会议录用",
+      "code": "",
+      "data": "",
+      "project": ""
     }
   ]
 }
