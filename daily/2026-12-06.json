@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "recommended": "2026-12-06",
+  "papers": [
+    {
+      "short": "ShellBench",
+      "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
+      "org": "OpenClaw Foundation · Parsewave · Hugging Face · Paradigm · UC Berkeley · Columbia University · Red Hat · NVIDIA",
+      "published": "2026-11-24",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v2（2026-12-03 更新，沿用历史报告）",
+      "summary": "基于个人助理日常任务评估模型与 Harness 的影响，同时考虑任务正确性与安全性。历史报告记载 v2 扩大至 19 个模型、5 种 Harness。",
+      "insight": "借鉴模型与 Harness 的交叉实验设计；私有测试集与裁判机制限制独立复现。",
+      "url": "https://arxiv.org/abs/2611.32946",
+      "code": "",
+      "project": "https://openclaw.ai/blog/shellbench",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "Causal Claim-to-Trust Graph",
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "org": "University of Arizona · Starspark.ai · Texas A&M University · Stanford University",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "固定失败结果并反事实改变失败原因，研究监督智能体能否针对不同来源的错误调整长期信任。",
+      "insight": "借鉴反事实对照、局部信任更新与失败归因；图结构不一定优于按技能记录的基线，自动归因仍有挑战。",
+      "url": "https://arxiv.org/abs/2612.04824",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "ESTA-Mem",
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "org": "Nanjing University · Microsoft",
+      "published": "2026-12-03",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "将多智能体执行轨迹编译为类型化、可审计的任务状态，连接候选答案、观察与验证记录，并提供角色相关的记忆视图。",
+      "insight": "借鉴记忆来源绑定和状态审计；单任务视觉推理实验不能直接证明跨会话个性化效果。",
+      "url": "https://arxiv.org/abs/2612.05939",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "NetHack+",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "org": "Princeton University · Prime Intellect · MIT",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "基于 NetHack 构建可配置的长程 Agent 环境，支持难度控制、状态保存恢复、观察和操作接口配置以及基于检查点的探索。",
+      "insight": "借鉴可控任务分支、状态恢复与预算匹配实验；游戏指标不等同于真实任务成功率。",
+      "url": "https://arxiv.org/abs/2612.06161",
+      "code": "https://github.com/liujonathan24/NetHack-hub",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "General Agent Evaluation",
+      "title": "General Agent Evaluation",
+      "org": "IBM Research",
+      "published": "2026-02-26",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "search"
+      ],
+      "status": "NeurIPS 2026 会议动态（沿用历史报告）",
+      "summary": "提出 Exgentic 统一评估框架，减少不同 Agent 与 Benchmark 之间的接口耦合，支持多架构、多模型和多基准组合评估。",
+      "insight": "借鉴统一评估适配层与析因实验；协议转换和模型覆盖限制结论外推。",
+      "url": "https://arxiv.org/abs/2602.22953",
+      "code": "https://github.com/Exgentic/exgentic",
+      "project": "https://research.ibm.com/publications/general-agent-evaluation",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "PLAIDEval",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "org": "IBM Research - AI",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "分析多个指令遵循基准，以统一验证器构建可控约束维度的数据集，覆盖多种指令类型与不可解指令。",
+      "insight": "借鉴独立可控维度与逐项验证；合成难度筛选可能改变测试分布，不能直接衡量长程执行可靠性。",
+      "url": "https://arxiv.org/abs/2612.06258",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "Good Papers",
+      "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+      "org": "University of Virginia · University of Washington · University of Notre Dame · Microsoft · UIUC · UCF · FSU · USC",
+      "published": "2026-12-02",
+      "grade": "B",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv 预印本；历史报告称作者标注 WSDM 2027 Demo Track 接收",
+      "summary": "结合多个 AI 评审角色、人类投票与多智能体讨论，支持论文推荐与自然语言学术检索。",
+      "insight": "借鉴多视角评审与兴趣驱动检索；缺乏独立质量真值，弱相关不代表评审有效性。",
+      "url": "https://arxiv.org/abs/2612.04552",
+      "code": "https://github.com/LzyFischer/good-papers",
+      "project": "https://www.goodpapers.org",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    }
+  ]
+}

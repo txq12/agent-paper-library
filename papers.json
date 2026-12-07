@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-07",
+  "papers": [
+    {
+      "short": "HarnessTax",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "org": "UC Berkeley · Arena",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "summary": "固定模型、任务与执行预算，系统比较 coding agent 的不同 harness，分析成功率、推理成本以及系统提示、工具与子智能体的开销。论文报告复杂 harness 不一定带来显著的成功率提升，却可能增加成本。",
+      "insight": "借鉴控制变量、成本—成功率 Pareto 分析与组件消融；结论主要来自编码任务。",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "code": "https://github.com/HarnessTax/harnesstax",
+      "project": "https://harnesstax.github.io/",
+      "resourceNote": "代码链接来自原报告，当时未成功访问。"
+    },
+    {
+      "short": "Freehand",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "org": "Microsoft Research · 西安交大 · 浙大 · 复旦",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "summary": "将复杂的预设工作流简化为 Shell、自主管理上下文与资源计量机制，让模型自行决定执行策略。原报告指出强模型在该设置下可提升平均任务表现并降低成本，而较弱模型仍可能依赖原厂 harness。",
+      "insight": "探索依赖模型能力、任务难度与风险的自适应 harness 干预。",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "code": "https://github.com/microsoft/FreeHand",
+      "project": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "short": "Waiting for Gödel",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "org": "Inherent Labs · EPFL",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust"
+      ],
+      "summary": "将自我修改的 Editor 与被修改的 Target 分离，独立测量演化前后模型的改进能力。论文报告任务性能提升并不稳定地意味着改进能力本身增强，但演化后的 Editor 往往使用更少 token。",
+      "insight": "区分 Self-Improvement 与 Recursive Self-Improvement 的评估目标。",
+      "url": "https://arxiv.org/abs/2612.06167"
+    },
+    {
+      "short": "SkillTide",
+      "title": "SkillTide: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "org": "腾讯 · 武汉大学 · 香港中文大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "面向真实企业 Agent 环境，将用户交互与执行反馈转化为可追溯案例，结合受控 Skill 更新及持续评估构建演化闭环。原报告记载生产部署中的 Skill 相关缺陷率下降。",
+      "insight": "关注 Skill 更新归因、局部修复和回归测试；企业内部环境复现受限。",
+      "url": "https://arxiv.org/abs/2612.04441"
+    },
+    {
+      "short": "MedLean",
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "org": "清华大学 · 京东健康",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "summary": "将临床指南编码为可执行规则，通过 Lean 4 和 Z3 验证诊疗方案并引导修正。原报告还指出过于保守的安全机制可能遗漏必要的临床操作。",
+      "insight": "借鉴主动决策约束与遗漏风险评估；形式化保证依赖规则编码和状态提取质量。",
+      "url": "https://arxiv.org/abs/2612.06157"
+    },
+    {
+      "short": "MedResearch",
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "org": "西安交通大学 · 腾讯 Jarvis Lab · 剑桥大学",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "search",
+        "harness"
+      ],
+      "summary": "用医学文献筛选结果反向控制下一轮搜索，结合 Protocol Reader、Eligibility Memory 与 Search Controller，维护证据筛选状态、恢复检索或停止搜索。原报告显示在证据选择和报告综合任务中有所改善。",
+      "insight": "将记忆从静态知识存储扩展为驱动后续行动的决策状态。",
+      "url": "https://arxiv.org/abs/2612.01212",
+      "code": "https://github.com/Pureeeee/MedResearch"
+    },
+    {
+      "short": "DR Tulu 2",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "org": "Allen Institute for AI (Ai2)",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi"
+      ],
+      "summary": "提出 DR-Anything，自动构造搜索任务、验证器和模拟搜索环境，以本地检索替代强化学习训练中的实时搜索 API。原报告记录在多个领域中模拟环境训练与真实搜索训练效果相当。",
+      "insight": "降低 Agent RL 训练和搜索 API 成本；验证模拟到真实环境的迁移差距。",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "project": "https://allenai.org/blog/dr-tulu2"
+    },
+    {
+      "short": "MMSearchArt",
+      "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+      "org": "华为云 Post-Training Team",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi"
+      ],
+      "summary": "通过依赖感知的视觉推理任务构造，让中间视觉证据成为后续搜索的必要条件，再结合轨迹生成、SFT 与混合任务 RL 训练多模态研究 Agent。",
+      "insight": "借鉴多阶段任务依赖构建、开放式 rubric 设计和多 harness 混合训练。",
+      "url": "https://arxiv.org/abs/2612.05121"
+    },
+    {
+      "short": "Letting Models Manage Their Own Context",
+      "title": "Letting Models Manage Their Own Context: Where We Stand",
+      "org": "NVIDIA 相关研究（原报告表述）",
+      "recommended": "2026-12-04",
+      "published": "2026-11-25",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "研究由模型自主决定何时压缩上下文以及保留哪些内容。原报告举例指出，有限上下文预算下，模型自主上下文管理可改善长程任务表现。",
+      "insight": "补充阅读：关注上下文预算、压缩时机和信息保留策略。",
+      "url": "https://arxiv.org/abs/2611.34147",
+      "resourceNote": "补充推荐；等级为本阅读库整理时补标。"
+    },
+    {
+      "short": "Perdura",
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "org": "南洋理工大学 · 南京大学 · 清华大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "将任务决策留给模型、运行状态交给 runtime 持久化管理，以降低上下文与重复执行成本。原报告指出多个模型和基准组合位于成本—得分 Pareto 前沿。",
+      "insight": "补充阅读：研究模型决策权与 runtime 状态管理之间的边界。",
+      "url": "https://arxiv.org/abs/2612.05288",
+      "resourceNote": "补充推荐；等级为本阅读库整理时补标。"
+    },
+    {
+      "short": "EDGAR",
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "org": "UNSW · 港科大（广州） · DataCruiser",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "rsi"
+      ],
+      "status": "正文标注 WWW 2027；官方录用未独立核实",
+      "summary": "结合执行依赖图、历史经验与事实账本定位错误传播范围，从继续执行、局部回退或完整重启等策略中选择适合的恢复方式。原报告记载在七个评估集上的宏平均成功率优于若干基线。",
+      "insight": "从相同执行前缀构建不同恢复分支，借鉴反事实干预实验。",
+      "url": "https://arxiv.org/abs/2612.05065"
+    },
+    {
+      "short": "RSInfer",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "org": "阿里巴巴 · 香港科技大学",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "summary": "通过执行逻辑与状态解耦、事务化热更新、版本化状态及冷启动验证，为 Agent 自主优化提供更快、更安全的底层推理服务更新机制。原报告记载更新耗时大幅缩短并拦截隐蔽错误。",
+      "insight": "自我演化的可验证性、可回滚性和可追责性；适合借鉴到 Memory/Skill 更新。",
+      "url": "https://arxiv.org/abs/2612.05815",
+      "code": "https://github.com/open-agent-infra/RSInfer"
+    },
+    {
+      "short": "ORGWorld",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "org": "SecondAct · 上海人工智能实验室 · 澳门大学 · 浙江大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "summary": "将 Agent 评估扩展到模拟完整工作日，考察多任务执行、跨部门协作、动态调度及禁止行为约束。原报告指出多数模型难以完成所有责任。",
+      "insight": "学习并发责任、事件驱动环境和长程错误累积评估。",
+      "url": "https://arxiv.org/abs/2612.04464"
+    },
+    {
+      "short": "TURF",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "org": "University of Texas at Dallas",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "融合真实工具执行结果的分歧和最终回答的语义分歧估计 Agent 不确定性，并利用自适应采样降低重复执行成本。原报告记载在多个工具交互环境上的 AUROC 与 AUPR 改善。",
+      "insight": "从答案置信度扩展到执行状态风险，可用于触发记忆干预。",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "code": "https://github.com/Mtigeroffsay/TURF"
+    },
+    {
+      "short": "TraceWitness",
+      "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+      "org": "华东师范大学 · CertainAI · Shanghai Innovation Institute",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "利用冻结的执行证据、工具调用日志及事件顺序评估事后推理解释的忠实性。论文指出语义相似的推理重构仍可能遗漏真实执行的关键步骤。",
+      "insight": "利用可观察轨迹验证记忆如何影响动作，而非完全依赖模型事后解释。",
+      "url": "https://arxiv.org/abs/2612.05074",
+      "code": "https://github.com/C1ove-ai/tracewitness-evaluator",
+      "data": "https://huggingface.co/datasets/jerogo/tracewitness/tree/v1.0"
+    },
+    {
+      "short": "STAGER",
+      "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+      "org": "University of Turku · ELLIS Institute Finland · Aalborg University",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "search"
+      ],
+      "summary": "针对学生执行时访问到的真实中间状态提供教师监督，而非仅模仿教师的完整成功轨迹，并结合 GRPO 优化交互式全切片病理推理。原报告记载 9B 模型的任务准确率得到提升。",
+      "insight": "借鉴错误中间状态修正与贴近实际执行分布的医疗训练数据生成。",
+      "url": "https://arxiv.org/abs/2612.05599"
+    },
+    {
+      "short": "GAPMem",
+      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+      "org": "Redbear（通讯作者单位；其他单位未完整核实）",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "专项关注",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "以偏好为中心组织来源证据、观察场景、适用与排除条件，并在检索排序前进行边界过滤。原报告指出其探索性实验仅基于少量案例，不足以证明端到端防御有效。",
+      "insight": "优先排查与过度个性化、记忆准入及应用边界研究的创新性重叠。",
+      "url": "https://arxiv.org/abs/2612.05422"
+    },
+    {
+      "short": "NoteTaker",
+      "title": "Learning to Learn Experiential Knowledge",
+      "org": "University of Washington · Ai2 · JHU · CMU",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "将任务执行模型与长期 Notebook 更新模型分离，通过 SFT 和面向后续多任务收益的 RL 学习经验记忆提炼与更新。原报告记载 held-out 任务流平均成功率从 33.6% 提升至 53.8%。",
+      "insight": "重点学习长期记忆效用、credit assignment、持续任务流评估与跨环境迁移。",
+      "url": "https://arxiv.org/abs/2612.06319",
+      "code": "https://github.com/chentong0/notetaker"
+    },
+    {
+      "short": "CrossIRT",
+      "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+      "org": "腾讯混元 · LMU Munich",
+      "recommended": "2026-12-05",
+      "published": "2026-12-02",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "作者标注 AAAI 2027 Main Technical Track 接收；会议名单未独立核实",
+      "summary": "使用 Item Response Theory 连接多个 Agent Benchmark，重构执行轨迹中的过程信号，并检验本地有效性与跨基准迁移有效性。原报告指出重构指标改善了跨基准预测相关性，但仍存在明显局限。",
+      "insight": "学习构建效度、跨 Benchmark 有效性与过程指标验证；适用于 ACL Evaluation 研究。",
+      "url": "https://arxiv.org/abs/2612.04148",
+      "code": "https://github.com/Mckysse/CrossIRT"
+    },
+    {
+      "short": "DoctorGym",
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "org": "清华大学自动化系",
+      "recommended": "2026-12-05",
+      "published": "2026-12-02",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "summary": "构建可执行临床环境，将评估扩展到自主病史与证据获取、记录、决策提交、医嘱真实写入等过程。原报告指出完整病历问答表现无法充分反映自主临床交互能力。",
+      "insight": "借鉴 MCP/DOM/EMR 接口与过程状态验证，构建交互式医学 Agent 评估。",
+      "url": "https://arxiv.org/abs/2612.03266",
+      "code": "https://github.com/Daerwang2020/DoctorGym",
+      "data": "https://huggingface.co/datasets/Ziqianwwww/DoctorGym"
+    },
+    {
+      "short": "Beyond Competence",
+      "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents — A Study in Clinical Research",
+      "org": "香港城市大学 HKAI-sci · 清华大学自动化系",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "summary": "以临床研究复现为场景，区分 Agent 的能力障碍与任务决策授权障碍，研究专家上下文与强制流程干预对任务表现的影响。原报告显示额外干预并不稳定地提升性能。",
+      "insight": "探究 Agent 自主决策与人类确认的边界；避免简单等同任务能力与委托资格。",
+      "url": "https://arxiv.org/abs/2612.05529",
+      "code": "https://github.com/HKAI-Sci/clinical-study-reproduction-benchmark",
+      "data": "https://huggingface.co/datasets/HKAI-Sci/clinical-study-reproduction-benchmark",
+      "resourceNote": "数据集地址由作者提供，原报告未独立打开。"
+    },
+    {
+      "short": "FireAnt",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "org": "Qualcomm AI Research",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "使用结构化 API 状态替代高成本 GUI 截图输入，以模拟 API 环境及 Portable Action Layer 将轻量模型策略迁移到真实手机应用。原报告记载较小模型获得较好的成功率与 token 效率。",
+      "insight": "关注环境接口、工具抽象及交互协议对 Agent 性能和成本的影响。",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "project": "https://qualcomm-ai-research.github.io/device-api-agent/"
+    },
+    {
+      "short": "MESH",
+      "title": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
+      "org": "新加坡国立大学 · FlintxAI",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "summary": "将知识组织、迭代检索和缺失证据状态管理结合，区分导航摘要与最终答案所依据的原始证据。原报告显示证据召回率提升并不必然转化为答案 F1 提升。",
+      "insight": "分别评估检索完整性与证据应用有效性；适合研究可信检索和记忆应用。",
+      "url": "https://arxiv.org/abs/2612.05915"
+    },
+    {
+      "short": "ShellBench",
+      "title": "ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks",
+      "org": "OpenClaw Foundation · Parsewave · Hugging Face · Paradigm · UC Berkeley · Columbia University · Red Hat · NVIDIA",
+      "published": "2026-11-24",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v2（2026-12-03 更新，沿用历史报告）",
+      "summary": "基于个人助理日常任务评估模型与 Harness 的影响，同时考虑任务正确性与安全性。历史报告记载 v2 扩大至 19 个模型、5 种 Harness。",
+      "insight": "借鉴模型与 Harness 的交叉实验设计；私有测试集与裁判机制限制独立复现。",
+      "url": "https://arxiv.org/abs/2611.32946",
+      "code": "",
+      "project": "https://openclaw.ai/blog/shellbench",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "Causal Claim-to-Trust Graph",
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "org": "University of Arizona · Starspark.ai · Texas A&M University · Stanford University",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "固定失败结果并反事实改变失败原因，研究监督智能体能否针对不同来源的错误调整长期信任。",
+      "insight": "借鉴反事实对照、局部信任更新与失败归因；图结构不一定优于按技能记录的基线，自动归因仍有挑战。",
+      "url": "https://arxiv.org/abs/2612.04824",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "ESTA-Mem",
+      "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+      "org": "Nanjing University · Microsoft",
+      "published": "2026-12-03",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "将多智能体执行轨迹编译为类型化、可审计的任务状态，连接候选答案、观察与验证记录，并提供角色相关的记忆视图。",
+      "insight": "借鉴记忆来源绑定和状态审计；单任务视觉推理实验不能直接证明跨会话个性化效果。",
+      "url": "https://arxiv.org/abs/2612.05939",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "NetHack+",
+      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+      "org": "Princeton University · Prime Intellect · MIT",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "基于 NetHack 构建可配置的长程 Agent 环境，支持难度控制、状态保存恢复、观察和操作接口配置以及基于检查点的探索。",
+      "insight": "借鉴可控任务分支、状态恢复与预算匹配实验；游戏指标不等同于真实任务成功率。",
+      "url": "https://arxiv.org/abs/2612.06161",
+      "code": "https://github.com/liujonathan24/NetHack-hub",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "General Agent Evaluation",
+      "title": "General Agent Evaluation",
+      "org": "IBM Research",
+      "published": "2026-02-26",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "search"
+      ],
+      "status": "NeurIPS 2026 会议动态（沿用历史报告）",
+      "summary": "提出 Exgentic 统一评估框架，减少不同 Agent 与 Benchmark 之间的接口耦合，支持多架构、多模型和多基准组合评估。",
+      "insight": "借鉴统一评估适配层与析因实验；协议转换和模型覆盖限制结论外推。",
+      "url": "https://arxiv.org/abs/2602.22953",
+      "code": "https://github.com/Exgentic/exgentic",
+      "project": "https://research.ibm.com/publications/general-agent-evaluation",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "PLAIDEval",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "org": "IBM Research - AI",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv 预印本（沿用历史报告）",
+      "summary": "分析多个指令遵循基准，以统一验证器构建可控约束维度的数据集，覆盖多种指令类型与不可解指令。",
+      "insight": "借鉴独立可控维度与逐项验证；合成难度筛选可能改变测试分布，不能直接衡量长程执行可靠性。",
+      "url": "https://arxiv.org/abs/2612.06258",
+      "code": "",
+      "project": "",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    },
+    {
+      "short": "Good Papers",
+      "title": "Good Papers: Telling Which Research Papers Are Worth Reading",
+      "org": "University of Virginia · University of Washington · University of Notre Dame · Microsoft · UIUC · UCF · FSU · USC",
+      "published": "2026-12-02",
+      "grade": "B",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv 预印本；历史报告称作者标注 WSDM 2027 Demo Track 接收",
+      "summary": "结合多个 AI 评审角色、人类投票与多智能体讨论，支持论文推荐与自然语言学术检索。",
+      "insight": "借鉴多视角评审与兴趣驱动检索；缺乏独立质量真值，弱相关不代表评审有效性。",
+      "url": "https://arxiv.org/abs/2612.04552",
+      "code": "https://github.com/LzyFischer/good-papers",
+      "project": "https://www.goodpapers.org",
+      "data": "",
+      "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
+      "recommended": "2026-12-06"
+    }
+  ]
+}

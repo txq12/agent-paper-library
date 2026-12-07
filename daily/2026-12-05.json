@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "recommended": "2026-12-05",
+  "papers": [
+    {
+      "short": "NoteTaker",
+      "title": "Learning to Learn Experiential Knowledge",
+      "org": "University of Washington · Ai2 · JHU · CMU",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "将任务执行模型与长期 Notebook 更新模型分离，通过 SFT 和面向后续多任务收益的 RL 学习经验记忆提炼与更新。原报告记载 held-out 任务流平均成功率从 33.6% 提升至 53.8%。",
+      "insight": "重点学习长期记忆效用、credit assignment、持续任务流评估与跨环境迁移。",
+      "url": "https://arxiv.org/abs/2612.06319",
+      "code": "https://github.com/chentong0/notetaker"
+    },
+    {
+      "short": "CrossIRT",
+      "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+      "org": "腾讯混元 · LMU Munich",
+      "recommended": "2026-12-05",
+      "published": "2026-12-02",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "作者标注 AAAI 2027 Main Technical Track 接收；会议名单未独立核实",
+      "summary": "使用 Item Response Theory 连接多个 Agent Benchmark，重构执行轨迹中的过程信号，并检验本地有效性与跨基准迁移有效性。原报告指出重构指标改善了跨基准预测相关性，但仍存在明显局限。",
+      "insight": "学习构建效度、跨 Benchmark 有效性与过程指标验证；适用于 ACL Evaluation 研究。",
+      "url": "https://arxiv.org/abs/2612.04148",
+      "code": "https://github.com/Mckysse/CrossIRT"
+    },
+    {
+      "short": "DoctorGym",
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts—Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "org": "清华大学自动化系",
+      "recommended": "2026-12-05",
+      "published": "2026-12-02",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "summary": "构建可执行临床环境，将评估扩展到自主病史与证据获取、记录、决策提交、医嘱真实写入等过程。原报告指出完整病历问答表现无法充分反映自主临床交互能力。",
+      "insight": "借鉴 MCP/DOM/EMR 接口与过程状态验证，构建交互式医学 Agent 评估。",
+      "url": "https://arxiv.org/abs/2612.03266",
+      "code": "https://github.com/Daerwang2020/DoctorGym",
+      "data": "https://huggingface.co/datasets/Ziqianwwww/DoctorGym"
+    },
+    {
+      "short": "Beyond Competence",
+      "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents — A Study in Clinical Research",
+      "org": "香港城市大学 HKAI-sci · 清华大学自动化系",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "summary": "以临床研究复现为场景，区分 Agent 的能力障碍与任务决策授权障碍，研究专家上下文与强制流程干预对任务表现的影响。原报告显示额外干预并不稳定地提升性能。",
+      "insight": "探究 Agent 自主决策与人类确认的边界；避免简单等同任务能力与委托资格。",
+      "url": "https://arxiv.org/abs/2612.05529",
+      "code": "https://github.com/HKAI-Sci/clinical-study-reproduction-benchmark",
+      "data": "https://huggingface.co/datasets/HKAI-Sci/clinical-study-reproduction-benchmark",
+      "resourceNote": "数据集地址由作者提供，原报告未独立打开。"
+    },
+    {
+      "short": "FireAnt",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "org": "Qualcomm AI Research",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "使用结构化 API 状态替代高成本 GUI 截图输入，以模拟 API 环境及 Portable Action Layer 将轻量模型策略迁移到真实手机应用。原报告记载较小模型获得较好的成功率与 token 效率。",
+      "insight": "关注环境接口、工具抽象及交互协议对 Agent 性能和成本的影响。",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "project": "https://qualcomm-ai-research.github.io/device-api-agent/"
+    },
+    {
+      "short": "MESH",
+      "title": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
+      "org": "新加坡国立大学 · FlintxAI",
+      "recommended": "2026-12-05",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "summary": "将知识组织、迭代检索和缺失证据状态管理结合，区分导航摘要与最终答案所依据的原始证据。原报告显示证据召回率提升并不必然转化为答案 F1 提升。",
+      "insight": "分别评估检索完整性与证据应用有效性；适合研究可信检索和记忆应用。",
+      "url": "https://arxiv.org/abs/2612.05915"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "recommended": "2026-12-04",
+  "papers": [
+    {
+      "short": "HarnessTax",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "org": "UC Berkeley · Arena",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "summary": "固定模型、任务与执行预算，系统比较 coding agent 的不同 harness，分析成功率、推理成本以及系统提示、工具与子智能体的开销。论文报告复杂 harness 不一定带来显著的成功率提升，却可能增加成本。",
+      "insight": "借鉴控制变量、成本—成功率 Pareto 分析与组件消融；结论主要来自编码任务。",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "code": "https://github.com/HarnessTax/harnesstax",
+      "project": "https://harnesstax.github.io/",
+      "resourceNote": "代码链接来自原报告，当时未成功访问。"
+    },
+    {
+      "short": "Freehand",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "org": "Microsoft Research · 西安交大 · 浙大 · 复旦",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "summary": "将复杂的预设工作流简化为 Shell、自主管理上下文与资源计量机制，让模型自行决定执行策略。原报告指出强模型在该设置下可提升平均任务表现并降低成本，而较弱模型仍可能依赖原厂 harness。",
+      "insight": "探索依赖模型能力、任务难度与风险的自适应 harness 干预。",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "code": "https://github.com/microsoft/FreeHand",
+      "project": "https://microsoft.github.io/FreeHand/"
+    },
+    {
+      "short": "Waiting for Gödel",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "org": "Inherent Labs · EPFL",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust"
+      ],
+      "summary": "将自我修改的 Editor 与被修改的 Target 分离，独立测量演化前后模型的改进能力。论文报告任务性能提升并不稳定地意味着改进能力本身增强，但演化后的 Editor 往往使用更少 token。",
+      "insight": "区分 Self-Improvement 与 Recursive Self-Improvement 的评估目标。",
+      "url": "https://arxiv.org/abs/2612.06167"
+    },
+    {
+      "short": "SkillTide",
+      "title": "SkillTide: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "org": "腾讯 · 武汉大学 · 香港中文大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "面向真实企业 Agent 环境，将用户交互与执行反馈转化为可追溯案例，结合受控 Skill 更新及持续评估构建演化闭环。原报告记载生产部署中的 Skill 相关缺陷率下降。",
+      "insight": "关注 Skill 更新归因、局部修复和回归测试；企业内部环境复现受限。",
+      "url": "https://arxiv.org/abs/2612.04441"
+    },
+    {
+      "short": "MedLean",
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "org": "清华大学 · 京东健康",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "summary": "将临床指南编码为可执行规则，通过 Lean 4 和 Z3 验证诊疗方案并引导修正。原报告还指出过于保守的安全机制可能遗漏必要的临床操作。",
+      "insight": "借鉴主动决策约束与遗漏风险评估；形式化保证依赖规则编码和状态提取质量。",
+      "url": "https://arxiv.org/abs/2612.06157"
+    },
+    {
+      "short": "MedResearch",
+      "title": "MedResearch: A Screening-Guided Agent for Medical Deep Research",
+      "org": "西安交通大学 · 腾讯 Jarvis Lab · 剑桥大学",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "search",
+        "harness"
+      ],
+      "summary": "用医学文献筛选结果反向控制下一轮搜索，结合 Protocol Reader、Eligibility Memory 与 Search Controller，维护证据筛选状态、恢复检索或停止搜索。原报告显示在证据选择和报告综合任务中有所改善。",
+      "insight": "将记忆从静态知识存储扩展为驱动后续行动的决策状态。",
+      "url": "https://arxiv.org/abs/2612.01212",
+      "code": "https://github.com/Pureeeee/MedResearch"
+    },
+    {
+      "short": "DR Tulu 2",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "org": "Allen Institute for AI (Ai2)",
+      "recommended": "2026-12-04",
+      "published": "2026-12-01",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi"
+      ],
+      "summary": "提出 DR-Anything，自动构造搜索任务、验证器和模拟搜索环境，以本地检索替代强化学习训练中的实时搜索 API。原报告记录在多个领域中模拟环境训练与真实搜索训练效果相当。",
+      "insight": "降低 Agent RL 训练和搜索 API 成本；验证模拟到真实环境的迁移差距。",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "project": "https://allenai.org/blog/dr-tulu2"
+    },
+    {
+      "short": "MMSearchArt",
+      "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+      "org": "华为云 Post-Training Team",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi"
+      ],
+      "summary": "通过依赖感知的视觉推理任务构造，让中间视觉证据成为后续搜索的必要条件，再结合轨迹生成、SFT 与混合任务 RL 训练多模态研究 Agent。",
+      "insight": "借鉴多阶段任务依赖构建、开放式 rubric 设计和多 harness 混合训练。",
+      "url": "https://arxiv.org/abs/2612.05121"
+    },
+    {
+      "short": "Letting Models Manage Their Own Context",
+      "title": "Letting Models Manage Their Own Context: Where We Stand",
+      "org": "NVIDIA 相关研究（原报告表述）",
+      "recommended": "2026-12-04",
+      "published": "2026-11-25",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "研究由模型自主决定何时压缩上下文以及保留哪些内容。原报告举例指出，有限上下文预算下，模型自主上下文管理可改善长程任务表现。",
+      "insight": "补充阅读：关注上下文预算、压缩时机和信息保留策略。",
+      "url": "https://arxiv.org/abs/2611.34147",
+      "resourceNote": "补充推荐；等级为本阅读库整理时补标。"
+    },
+    {
+      "short": "Perdura",
+      "title": "Perdura: The Model Decides, the Runtime Keeps State",
+      "org": "南洋理工大学 · 南京大学 · 清华大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness"
+      ],
+      "summary": "将任务决策留给模型、运行状态交给 runtime 持久化管理，以降低上下文与重复执行成本。原报告指出多个模型和基准组合位于成本—得分 Pareto 前沿。",
+      "insight": "补充阅读：研究模型决策权与 runtime 状态管理之间的边界。",
+      "url": "https://arxiv.org/abs/2612.05288",
+      "resourceNote": "补充推荐；等级为本阅读库整理时补标。"
+    },
+    {
+      "short": "EDGAR",
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "org": "UNSW · 港科大（广州） · DataCruiser",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "rsi"
+      ],
+      "status": "正文标注 WWW 2027；官方录用未独立核实",
+      "summary": "结合执行依赖图、历史经验与事实账本定位错误传播范围，从继续执行、局部回退或完整重启等策略中选择适合的恢复方式。原报告记载在七个评估集上的宏平均成功率优于若干基线。",
+      "insight": "从相同执行前缀构建不同恢复分支，借鉴反事实干预实验。",
+      "url": "https://arxiv.org/abs/2612.05065"
+    },
+    {
+      "short": "RSInfer",
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "org": "阿里巴巴 · 香港科技大学",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "summary": "通过执行逻辑与状态解耦、事务化热更新、版本化状态及冷启动验证，为 Agent 自主优化提供更快、更安全的底层推理服务更新机制。原报告记载更新耗时大幅缩短并拦截隐蔽错误。",
+      "insight": "自我演化的可验证性、可回滚性和可追责性；适合借鉴到 Memory/Skill 更新。",
+      "url": "https://arxiv.org/abs/2612.05815",
+      "code": "https://github.com/open-agent-infra/RSInfer"
+    },
+    {
+      "short": "ORGWorld",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "org": "SecondAct · 上海人工智能实验室 · 澳门大学 · 浙江大学等",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "summary": "将 Agent 评估扩展到模拟完整工作日，考察多任务执行、跨部门协作、动态调度及禁止行为约束。原报告指出多数模型难以完成所有责任。",
+      "insight": "学习并发责任、事件驱动环境和长程错误累积评估。",
+      "url": "https://arxiv.org/abs/2612.04464"
+    },
+    {
+      "short": "TURF",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "org": "University of Texas at Dallas",
+      "recommended": "2026-12-04",
+      "published": "2026-12-02",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "融合真实工具执行结果的分歧和最终回答的语义分歧估计 Agent 不确定性，并利用自适应采样降低重复执行成本。原报告记载在多个工具交互环境上的 AUROC 与 AUPR 改善。",
+      "insight": "从答案置信度扩展到执行状态风险，可用于触发记忆干预。",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "code": "https://github.com/Mtigeroffsay/TURF"
+    },
+    {
+      "short": "TraceWitness",
+      "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+      "org": "华东师范大学 · CertainAI · Shanghai Innovation Institute",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "利用冻结的执行证据、工具调用日志及事件顺序评估事后推理解释的忠实性。论文指出语义相似的推理重构仍可能遗漏真实执行的关键步骤。",
+      "insight": "利用可观察轨迹验证记忆如何影响动作，而非完全依赖模型事后解释。",
+      "url": "https://arxiv.org/abs/2612.05074",
+      "code": "https://github.com/C1ove-ai/tracewitness-evaluator",
+      "data": "https://huggingface.co/datasets/jerogo/tracewitness/tree/v1.0"
+    },
+    {
+      "short": "STAGER",
+      "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+      "org": "University of Turku · ELLIS Institute Finland · Aalborg University",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "search"
+      ],
+      "summary": "针对学生执行时访问到的真实中间状态提供教师监督，而非仅模仿教师的完整成功轨迹，并结合 GRPO 优化交互式全切片病理推理。原报告记载 9B 模型的任务准确率得到提升。",
+      "insight": "借鉴错误中间状态修正与贴近实际执行分布的医疗训练数据生成。",
+      "url": "https://arxiv.org/abs/2612.05599"
+    },
+    {
+      "short": "GAPMem",
+      "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+      "org": "Redbear（通讯作者单位；其他单位未完整核实）",
+      "recommended": "2026-12-04",
+      "published": "2026-12-03",
+      "grade": "专项关注",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "以偏好为中心组织来源证据、观察场景、适用与排除条件，并在检索排序前进行边界过滤。原报告指出其探索性实验仅基于少量案例，不足以证明端到端防御有效。",
+      "insight": "优先排查与过度个性化、记忆准入及应用边界研究的创新性重叠。",
+      "url": "https://arxiv.org/abs/2612.05422"
+    }
+  ]
+}
