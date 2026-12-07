@@ -543,6 +543,136 @@
       "data": "",
       "resourceNote": "来自 12 月 6 日历史推荐；本次迁移未重新核验论文、机构、录用状态或资源链接。",
       "recommended": "2026-12-06"
+    },
+    {
+      "short": "Implicit Preference Updates",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "org": "Zarreen Reza（论文未注明机构）",
+      "recommended": "2026-12-07",
+      "published": "2026-09-07",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-07 新公告，原始提交日期较早",
+      "summary": "将生活事件隐含的偏好变化与显式偏好更新、记忆检索分开评估，发现模型可能固守旧偏好，也可能错误覆盖明确偏好。",
+      "insight": "9 个模型、27,720 个样本；隐式更新准确率 2.2–13.3%，人工标注 93.3%。单人标注 60 项、合成英文对话与二选一评估限制外推。可借鉴显式/隐式成对诊断。",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "code": "https://github.com/znreza/behavior-infer-event-based-preference",
+      "data": "https://huggingface.co/datasets/Znreza/event-to-preference-inference",
+      "project": "",
+      "resourceNote": "代码与数据页面已核实可访问。"
+    },
+    {
+      "short": "Ranking Beyond Retrieval",
+      "title": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
+      "org": "PayPal, Inc.",
+      "recommended": "2026-12-07",
+      "published": "2026-12-03",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "search"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-07 公告",
+      "summary": "在企业 MCP 工具发现中限制历史使用频率加权，结合 LLM 相关性重排序与精确名称解析，避免常用工具挤占正确工具。",
+      "insight": "50 个查询、2,264 个候选工具：Hit@1 从 36% 提升至 74%，再至 86%。借鉴有界个性化与配对检验；小样本、单一企业工具场景限制泛化。",
+      "url": "https://arxiv.org/abs/2612.06553",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码与数据。"
+    },
+    {
+      "short": "Nomi-Mem",
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "org": "HKUST · HKUST (Guangzhou) · Shanghai Jiao Tong University · SUSTech · ANU Intelligent",
+      "recommended": "2026-12-07",
+      "published": "2026-12-03",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "search"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-07 公告",
+      "summary": "通过稀疏主题关联索引与稠密证据检索的双向校准组织长期记忆，使用轻量门控融合两类信号。",
+      "insight": "LongMemEval R@5 90.58%，2Wiki 93.38%，MuSiQue 65.54%；平均 QA F1 50.76。借鉴检索与证据利用的分层消融；检索提升并不证明能避免过度个性化。",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实公开代码或独立数据。"
+    },
+    {
+      "short": "Sage-Med-Harness",
+      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+      "org": "上海人工智能实验室",
+      "recommended": "2026-12-07",
+      "published": "2026-12-01",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；近7天回溯",
+      "summary": "将医学资源与运行时控制组织成经过审计的组件关系图，按任务组装 Harness，经独立评估修正后将验证过的配置回流组件库。",
+      "insight": "10,857 个组件、14 个领域、5 个案例研究；ViroBench 五级分类 Macro-F1 85.8% 对 76.0%，病理 PD-L1 评分 ICC 0.930。可借鉴组件准入与动态组装；案例研究不是前瞻临床验证。",
+      "url": "https://arxiv.org/abs/2612.02356",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文首页标有项目及 GitHub 入口，本次未独立核实具体地址。"
+    },
+    {
+      "short": "SWO",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "org": "Columbia University · Cresta AI",
+      "recommended": "2026-12-07",
+      "published": "2026-11-06",
+      "grade": "A",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；作者标注 NeurIPS 2026 Meta Agents Workshop；2026-12-07 新公告",
+      "summary": "为元优化器提供结构化失败证据、可编辑工作流组件表示和跨轮次优化记忆，使其能定位并修复提示词、工具、流程或代码。",
+      "insight": "τ-bench 系列 Pass^1 最多提升 21.0 个百分点，VitaBench 提升 6.7 个百分点；优化 token 分别减少约 17.4% 和 27.3%。借鉴失败归因与回归测试；局部修复可能损害未见任务。",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实公开代码和数据；Workshop 信息来自作者标注。"
+    },
+    {
+      "short": "Evidential Graph Reasoning",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "org": "Fraunhofer IAIS · University of Bonn",
+      "recommended": "2026-12-07",
+      "published": "2026-12-03",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；作者标注 Findings of EACL 2027 接收；2026-12-07 公告",
+      "summary": "对检索到的知识图谱三元组赋予支持、反驳和不确定性信念，使用 Dempster–Shafer 融合及拒绝判断机制进行事实验证。",
+      "insight": "在 AVeriTeC 与 PubHealth 上评估三种模型；符号融合收益依赖证据方向性。PubHealth 准确率 67.75 对 67.07，但 Macro-F1 54.03 对 56.45。借鉴证据极性、拒答与负结果分析。",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "code": "https://github.com/afshinsadeghi/gbf-evidential-graph-reasoning",
+      "data": "https://huggingface.co/datasets/afshinsadeghi/evidential-graph-reasoning-kgs",
+      "project": "",
+      "resourceNote": "代码和数据页面已核实；会议录用状态来自作者标注。"
     }
   ]
 }
