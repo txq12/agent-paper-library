@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "recommended": "2026-12-08",
+  "papers": [
+    {
+      "short": "MemRSI",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "org": "Meta AI · Georgia Tech · UIUC · Stanford · NUS",
+      "recommended": "2026-12-08",
+      "published": "2026-11-26",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v2；2026-12-07 新增代码可用性说明，技术内容不变",
+      "summary": "构建结构化多模态记忆环境，通过 SFT、状态条件 GRPO 学习管理策略，再根据失败轨迹修改训练 harness，仅保留能够带来后续学习收益的修订。",
+      "insight": "三项主要基准平均裁判分数较最强受控基线高 8.6 点；Mem-Gallery 消融中 SC-GRPO 初始策略 85.62，递归演化后 88.03，固定最佳演化 harness 为 86.33。可借鉴训练环境与策略协同优化、独立验证修订；尚不能证明记忆效用提升等于过度个性化风险下降。",
+      "url": "https://arxiv.org/abs/2611.36706",
+      "code": "https://github.com/Litong-Liu/MemRSI",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库已核实可访问，含评估、演化及配置目录；未独立运行。"
+    },
+    {
+      "short": "MemRx",
+      "title": "Different Strokes for Different Folks: Memory Transformation Routing for LLM Agents",
+      "org": "University of Virginia",
+      "recommended": "2026-12-08",
+      "published": "2026-12-07",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "search"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-08 公告",
+      "summary": "根据查询和轻量检索探针选择原始、压缩、增强或结构化记忆视图；结合答案 F1、证据充分性及正确性监督预测不同视图的效用。",
+      "insight": "LoCoMo 上相对最强固定转换最高提升 2.05 F1 点；PerLTQA 中社会关系、事件、对话类别优于列出的基线，但 profile 类并非最优。可借鉴逐查询效用、负收益及原始历史对照；未专门评估个性化安全。",
+      "url": "https://arxiv.org/abs/2612.10320",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到独立公开代码或数据链接。"
+    },
+    {
+      "short": "WebArena-Drift / MemoryRepair",
+      "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift",
+      "org": "Samsung Electronics · KT · 独立研究者（第三作者现任 SAIT，研究在加入前独立完成）",
+      "recommended": "2026-12-08",
+      "published": "2026-12-07",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-08 公告",
+      "summary": "构建保持任务可解的 UI 与工作流漂移环境，测量过时记忆比例及其相对无记忆的效用，并对失败相关记忆实施选择性修复。",
+      "insight": "Gemini-2.5-Flash 的漂移后记忆效用从 +3.1 提升至 +10.1 个百分点，Pro 从 -3.9 提升至 0.0；过时比例分别从 25.9% 到 20.5%、23.1% 到 20.3%。可借鉴漂移前后与无记忆配对实验；修复并未完全消除过时记忆，GUI 漂移不等于用户偏好漂移。",
+      "url": "https://arxiv.org/abs/2612.11614",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到独立公开代码或数据链接。"
+    },
+    {
+      "short": "BioMedEureka",
+      "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "org": "Microsoft Research · Stanford · Heidelberg University · Providence Genomics / Providence Cancer Institute · Recursion",
+      "recommended": "2026-12-08",
+      "published": "2026-12-07",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-08 公告",
+      "summary": "将真实纵向患者数据构建为可执行假设检验环境，以生存统计反馈训练模型搜索患者亚群和候选生物标志物关联。",
+      "insight": "36,542 名独立患者构成 51 个癌种—治疗队列（37 个训练、14 个留出）；外部数据可估计的 33 项假设中 21 项方向一致、10 项达到 p<0.05 且方向一致。可借鉴可验证统计奖励、留出队列和外部验证；观察性关联并不证明因果或临床疗效。",
+      "url": "https://arxiv.org/abs/2612.10515",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到独立公开代码或数据链接。"
+    },
+    {
+      "short": "STOPS",
+      "title": "When Is Enough Enough in Self-Evolving LLM Systems?",
+      "org": "George Washington University · 复旦大学",
+      "recommended": "2026-12-08",
+      "published": "2026-10-03",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v2；2026-12-07 实质更新（新增早停对照、重复实验及评估噪声分析）",
+      "summary": "将自我演化停止决策建模为在线序贯检验，并使用变化点估计选择先前版本作为最终输出，以减少无效迭代和验证集过拟合。",
+      "insight": "SkillOpt + DeepSeek V4 Flash 在 SearchQA 中由 40 轮缩短至 4 轮，token 减少 91.6%，未见测试准确率 82.43% 对比 82.00%。可借鉴停止规则和最佳版本回退；单个示例不能代表所有任务或证明统计等效。",
+      "url": "https://arxiv.org/abs/2610.04756",
+      "code": "https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库含实现、测试及 traces 目录，已核实可访问。"
+    },
+    {
+      "short": "MAFL-Bench / MATracer",
+      "title": "Forensic Localization in LLM Multi-Agent Systems",
+      "org": "University of Louisville · University of North Texas",
+      "recommended": "2026-12-08",
+      "published": "2026-12-06",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "NeurIPS 2026（官方 Downloads 列表核实）；arXiv v1",
+      "summary": "构建多智能体错误工具调用的三层溯源评测，依次定位最初受影响的智能体、模块及具体污染单元；提出从粗到细的黑盒溯源方法。",
+      "insight": "评测含 21,200 条交互日志、三类应用场景和四类通信结构；作者报告相对十种基线在几乎所有配置和攻击下取得更好的定位结果。可借鉴层级归因与带真值的过程评估；攻击溯源不等于预防攻击或一般推理错误归因。",
+      "url": "https://arxiv.org/abs/2612.09438",
+      "code": "https://github.com/kalis757/MAFL-Bench",
+      "data": "https://github.com/kalis757/MAFL-Bench/blob/main/dataset.tar.gz",
+      "project": "",
+      "resourceNote": "仓库及数据压缩包条目已核实存在，未下载复现。"
+    },
+    {
+      "short": "CHASE",
+      "title": "CHASE: Conformal Heuristic Search for Multi-hop Evidence Retrieval on Knowledge Graphs",
+      "org": "VinUniversity",
+      "recommended": "2026-12-08",
+      "published": "2026-12-06",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-08 公告",
+      "summary": "用问题级共形校准确定多跳图搜索剪枝阈值，结合瓶颈动态规划在搜索过程中控制候选答案覆盖率；无法认证目标覆盖率时拒绝承诺。",
+      "insight": "在 WebQSP、CWQ、BioHopR 的二跳设置中，交换性重划分的覆盖率在相关目标区间距目标 0.5 个百分点以内；剪枝访问的 DP 状态减少至未剪枝的 1/3–1/27，保持输出一致。可借鉴检索覆盖约束与拒绝机制；保证依赖交换性、图完整性及可达性上限。",
+      "url": "https://arxiv.org/abs/2612.09862",
+      "code": "https://github.com/chikien07012006/CHASE",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库可访问，描述标注 WIP；未运行。"
+    }
+  ]
+}
