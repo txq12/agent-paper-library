@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "recommended": "2026-12-09",
+  "papers": [
+    {
+      "short": "SOMem",
+      "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+      "org": "复旦大学 · 百度 · 中国人民大学 · 清华大学",
+      "recommended": "2026-12-09",
+      "published": "2026-12-08",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "联合维护分层记忆模式与版本化内容，区分时间替代、追溯纠错、未决冲突与条件共存，通过 SCOPO 对中间记忆状态的语义有效性与结构健康进行监督。",
+      "insight": "BEAM 100K、500K、1M 总分分别为62.84、59.55、55.88；对应最强外部基线为55.45、55.35、55.49。借鉴状态级奖励、版本追踪及冲突分类；偏好遵循并非全面领先，不能替代上下文适用性评估。",
+      "url": "https://arxiv.org/abs/2612.12580",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称接收后发布资源；未核实公开代码或数据。"
+    },
+    {
+      "short": "REMEDY-RAG",
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "org": "浙江大学 · 清华大学 · 中山大学",
+      "recommended": "2026-12-09",
+      "published": "2026-11-22",
+      "grade": "S",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust",
+        "rsi"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "从历史执行发现候选工作流，根据相同任务有无干预的配对收益学习证据条件化部署策略，独立验证后选择复用或不干预。",
+      "insight": "固定工作流时，条件化准入将三个问答基准宏 F1 从47.0提高至50.3；五个基准上冻结 Qwen3-8B 达50.8宏F1，离线适配计算较最强基线减少80.1%。借鉴配对效用、独立验证与拒绝复用；不能直接外推到个性化记忆。",
+      "url": "https://arxiv.org/abs/2612.11788",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月9日新公告，原始提交为11月22日。作者声明代码 https://github.com/ZJU-REAL/Remedy-RAG，但独立访问未成功。"
+    },
+    {
+      "short": "HarnessNet",
+      "title": "HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control",
+      "org": "中山大学 · 南开大学 · 清华大学深圳国际研究生院 · 鹏城实验室 · 独立研究者",
+      "recommended": "2026-12-09",
+      "published": "2026-12-08",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "冻结基础 LLM，把外部执行控制逻辑变成可学习的神经策略，在请求模型、执行命令、读取观察、结束任务等操作间进行决策，先模仿人工 Harness，再通过任务奖励优化。",
+      "insight": "AppWorld 57个开发任务中，模仿学习和 Meta-Harness 均达到86.0%，48次训练尝试后的两次奖励驱动更新达到91.2%。借鉴独立控制器与预算匹配；开发集结果不足以证明跨任务泛化。",
+      "url": "https://arxiv.org/abs/2612.12582",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到独立核实的公开代码或数据。"
+    },
+    {
+      "short": "Forth-and-Back",
+      "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "org": "University of Georgia · Georgia Institute of Technology",
+      "recommended": "2026-12-09",
+      "published": "2026-12-08",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "从成功轨迹提炼技能，从失败结果逐步向前追溯关键错误，区分技能本身缺陷、调用不当与原子动作失败，分别修复或生成可复用经验。",
+      "insight": "作者报告 WebArena-verified 成功率相对最强基线最高提高10.3个百分点，AppWorld任务及场景完成率分别提高12.0和7.9个百分点。借鉴失败归因与修复干预；语言推断归因不等价于真实因果识别。",
+      "url": "https://arxiv.org/abs/2612.12383",
+      "code": "https://github.com/plusnli/Forth-and-Back",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库页面已核实；未核实独立数据下载链接。"
+    },
+    {
+      "short": "MedDecisionBench / Jev",
+      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "org": "香港中文大学 · 西湖大学",
+      "recommended": "2026-12-09",
+      "published": "2026-10-23",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "将医学智能体的中间步骤拆成九种判别决策原语，构建18条评测轨道共9310个样本，对比判别模型与生成式模型，并依据置信度进行混合路由。",
+      "insight": "18轨道均值准确率0.758对0.790；152例闭环测试中混合策略成本为纯LLM方案59%，等待时间72%，成功率差-2.0个百分点（90%区间-6.9至+3.0）。借鉴决策原语拆分与选择性预测；端到端非劣效尚未得到充分证明。",
+      "url": "https://arxiv.org/abs/2612.11744",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月9日新公告，原始提交为10月23日。作者称将发布代码和数据；MIMIC衍生数据受使用协议限制。"
+    },
+    {
+      "short": "MaxSail",
+      "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+      "org": "Maxwell Team（原文署名；所属企业未核实）",
+      "recommended": "2026-12-09",
+      "published": "2026-12-08",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "结合答案先行的知识图谱任务构建、工具轨迹监督与强化学习，并以 VeriMax 根据候选答案验证结果控制后续搜索。",
+      "insight": "35B-A3B模型配合VeriMax在AVG@8下报告BrowseComp 86.9%、DeepSearchQA 90.7 F1、留出LoHoSearch 48.3%。借鉴证据依赖任务构建与验证驱动探索；跨系统预算及工具条件不同，不宜直接比较排名。",
+      "url": "https://arxiv.org/abs/2612.12367",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实团队所属公司及公开代码、数据链接。"
+    },
+    {
+      "short": "Clinical Safety, Empathy and Sycophancy",
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "org": "Algoma University",
+      "recommended": "2026-12-09",
+      "published": "2026-11-09",
+      "grade": "专项关注",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv 预印本 v1；2026-12-09 新公告，正式录用未独立核实",
+      "summary": "将医疗对话的临床完整性与关系同理心分开评分，引入安全门控以及常规问诊和安全拒绝的评价指标。",
+      "insight": "500个身心健康查询、5个模型；表III报告Gemma 4在心理和身体健康查询的谄媚顺从率分别为10.8%和6.0%。借鉴同理心与事实性分轴；单轮静态查询及LLM裁判无法充分隔离社会压力的因果效应。",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月9日新公告，原始提交为11月9日。作者备注Globecom conference，未独立核实录用；未找到公开代码或数据。"
+    }
+  ]
+}
