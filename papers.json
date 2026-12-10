@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "papers": [
     {
       "short": "HarnessTax",
@@ -1110,6 +1110,180 @@
       "data": "",
       "project": "",
       "resourceNote": "12月9日新公告，原始提交为11月9日。作者备注Globecom conference，未独立核实录用；未找到公开代码或数据。"
+    },
+    {
+      "short": "CMI",
+      "title": "Controlled Memory Interference in Continual LLM Agents",
+      "org": "西北工业大学、中国地质大学（北京）、中国科学院、香港理工大学、EPFL、新加坡国立大学",
+      "published": "2026-08-07",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv v3（2026-12-09）；作者注明 AAAI 2027 接收，未独立核实会议名单",
+      "summary": "构造受控记忆关系干扰，将持续记忆更新中的检索暴露与暴露后的答案采纳拆开评测；比较重复历史、无关记录、同槽冲突及更新权威等因素。",
+      "insight": "TravelPlanner count=8 的同槽冲突下，词法检索目标 R@3 为34%，目标已检索时答对率100%；稠密检索分别为54%和74.1%。可借鉴阶段化诊断和匹配干预。PERMA 增强训练评估存在7条输入重叠，且实验为受控构造，不能外推为所有个人代理的真实场景防御。",
+      "url": "https://arxiv.org/abs/2608.07622",
+      "code": "https://github.com/Dawn-Buendia/Controlled-Memory-Interference-in-Continual-LLM-Agents",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日替换公告；已核实公共仓库含脚本、重建说明和汇总结果，不提供转换后的数据及逐样本输出。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "CATCH",
+      "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "org": "北京航空航天大学、上海交通大学、中国人民大学",
+      "published": "2026-12-09",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027 接收，未独立核实会议名单",
+      "summary": "用问题揭示前的记忆可访问性约束和长度匹配的反事实轨迹对，区分状态可用性、语义读取与状态到行动转换三个瓶颈。",
+      "insight": "14种路径、32K–128K轨迹；source-native 上预先固定的活跃上下文路径 PCS 为0–26.3%，允许问题揭示后读取原始历史的路径为81.3–98.8%。可借鉴双样本状态与行动联合正确指标；不同访问权限的路径不是同等信息条件下的算法排名。",
+      "url": "https://arxiv.org/abs/2612.15367",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日新公告。附录披露可复现性边界，暂未核实独立公开代码或数据下载入口。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "INTERACT-Med",
+      "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+      "org": "Scale AI Research",
+      "published": "2026-11-30",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v3（2026-12-08）；2026-12-10 官方研究介绍",
+      "summary": "依据339篇临床沟通文献构建107种患者行为，通过 Gatekeeper 与 Actor 分离事实披露、信息失真及纠正条件和自然语言生成。",
+      "insight": "199个MedQA病例、27个模型；需询问的关键事实覆盖率随四个互动条件由78.1%降至65.9%、61.9%、49.3%，失真事实纠正率22.8%。可借鉴同病例行为干预与独立行为控制；模拟单次问诊不等同于真实临床表现。",
+      "url": "https://arxiv.org/abs/2612.00262",
+      "code": "",
+      "data": "",
+      "project": "https://labs.scale.com/blog/interact-med",
+      "resourceNote": "近14天回溯首次提交，近期修订及12月10日官方介绍；未核实完整代码或基准下载链接。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "DEC-MEM",
+      "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "org": "University of Virginia、Meta、Nokia",
+      "published": "2026-12-08",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过反事实探测区分研发假设失败与实验执行等混杂失败，并将失败归因、证据纳入记忆写入和后续检索，避免错误排除有价值的研究假设。",
+      "insight": "30轮研发流、10个随机种子；三种骨干的假阴性锁定率分别为0.392、0.198、0.212，而若干传统记忆基线接近1。可借鉴失败归因、反事实复测及长期锁定率；受控注入失败和真实科研失败仍有分布差异。",
+      "url": "https://arxiv.org/abs/2612.14007",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日新公告。作者声明代码地址 https://github.com/YinhanHe123/ICLR2027-Deconfounded-Memory-Mechanism ，本次未能独立访问，未标作已核实代码。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "OPSDM",
+      "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+      "org": "中国科学技术大学、香港城市大学",
+      "published": "2026-12-09",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将长程个性化记忆构建转化为分块同策略自蒸馏，利用历史一致性与未来查询效用构造特权教师监督，并在线重建学生前缀记忆状态。",
+      "insight": "PersonaMem/PERMA六种设置的平均准确率47.17%，最强表中平均基线42.96%；检索信息平均545.8 token。可借鉴密集操作监督与在线回放；未来查询仅作为训练特权信息，评价需防止泄漏，现有结果不直接证明过度个性化防御。",
+      "url": "https://arxiv.org/abs/2612.14993",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日新公告。暂未核实独立公开代码或数据链接。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "Improving the Improver",
+      "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+      "org": "Carnegie Mellon University",
+      "published": "2026-12-08",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "在固定基础模型下协同演化 Creator 与 Executor，并通过每代 Creator 在相同参考执行器和预算上的单轮优化能力，检验改进者本身是否持续变强。",
+      "insight": "三个搜索基准和三种模型下，演化后的 Creator 可以优于初代，但提升跨代波动而非累积，Executor 收益也未加速。适合设计 RSI 的二阶能力评估，避免仅用首末性能作为递归改进证据；结论限于研究中的搜索任务与演化协议。",
+      "url": "https://arxiv.org/abs/2612.14010",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日新公告。未核实独立代码或数据发布。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "HarnessWorld",
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "org": "南方科技大学、江汉大学、上海财经大学、北京航空航天大学",
+      "published": "2026-12-09",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "学习预测 Harness 编辑后行为与任务表现的世界模型，进行多步预演、执行最佳路径首个编辑并利用真实反馈在线更新预测器。",
+      "insight": "AppWorld总TGC 63.6对全量评估61.9，ScienceWorld总均分49.5对48.6；GPU小时分别90.7对162.6、48.1对84.2，但留出任务成绩均低于全量评估。值得借鉴预算匹配的编辑选择及模型校准实验。",
+      "url": "https://arxiv.org/abs/2612.15249",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日新公告。未核实公开实现或数据链接。",
+      "recommended": "2026-12-10"
+    },
+    {
+      "short": "SeaMem",
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "org": "清华大学",
+      "published": "2026-10-25",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "search",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；2026-12-10 新公告（原始提交日期较早）",
+      "summary": "保留原始历史，以Owner组织证据，由Planner按线索跨域检索，并通过分域配额探索无显式查询线索的遗漏证据。",
+      "insight": "MemoryAgentBench整体63.3±0.6，对原始长上下文阅读59.2，约半数token；但token量约为BM25-45k的2.4倍，部分基线复现与原报告差异较大。可借鉴覆盖分配与原始记录证据保留，不应仅凭结果认定全面优于RAG。",
+      "url": "https://arxiv.org/abs/2612.13756",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "12月10日官方新公告，arXiv原始提交显示10月25日，非过去24小时首次提交。暂未核实独立公开代码或数据链接。",
+      "recommended": "2026-12-10"
     }
   ]
 }
