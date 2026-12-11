@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "recommended": "2026-12-11",
+  "papers": [
+    {
+      "short": "ASSAY",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "org": "University of Chicago · MIT · Stanford University",
+      "recommended": "2026-12-11",
+      "published": "2026-12-10",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过成功和失败轨迹的前缀树定位分歧状态，在相同状态进行有/无候选修改的配对反事实执行，并在未见状态上采用序贯检验决定是否接受修改。",
+      "insight": "四个基准、两种骨干模型的八个设置中，等 rollout 预算下均领先演化基线，平均高 5.6 分；共享前缀使每对测试 token 减少 35–52%。可借鉴局部干预与独立验证；依赖状态可恢复性和候选修改质量。",
+      "url": "https://arxiv.org/abs/2612.17171",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文公告称有代码，但尚未独立核实具体仓库；无已核实独立数据链接。"
+    },
+    {
+      "short": "SACD",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "org": "Emory University · Causal Dynamics Lab",
+      "recommended": "2026-12-11",
+      "published": "2026-12-09",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本；12-11 新公告",
+      "summary": "通过技能级和行为级干预学习任务、技能片段、行为及结果之间的因果图，支持执行前效用预测和执行后错误归因。",
+      "insight": "作者报告移除有害技能片段平均提高成功率 20.3%（原文相对表述），裁剪中性片段使文本压缩 31.5% 且性能损失很小。可借鉴行为中介和反事实归因；因果识别依赖建模及干预假设，不能直接推广至个人偏好。",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的公开代码或独立数据链接。"
+    },
+    {
+      "short": "Mini-Frontier-Lab",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "org": "Meta FAIR · Meta TBD · Stanford University · UC Berkeley · Princeton University 等",
+      "recommended": "2026-12-11",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "构建 29 个开放式 LLM 研发任务及串联训练环境，测试从随机权重开始的预训练到后训练全流程，并以专家辅助设定的 Frontier bar 评估。",
+      "insight": "八个前沿模型中最佳达标 pass@1 仅 3.4%；行为分析显示反复尝试原方案远多于切换思路。可借鉴长程交付物链与研究策略评估；GPU 成本高，研发任务达标不是完整 RSI 的充分证据。",
+      "url": "https://arxiv.org/abs/2612.17333",
+      "code": "https://github.com/facebookresearch/mini-frontier-lab",
+      "data": "",
+      "project": "",
+      "resourceNote": "官方 GitHub 可访问；未单独核实独立数据下载链接。"
+    },
+    {
+      "short": "Handoff Reuse Penalty",
+      "title": "What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions",
+      "org": "University of Queensland · Google Australia · CSIRO",
+      "recommended": "2026-12-11",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "search",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 ECIR 2027 short paper 接收，未独立核验",
+      "summary": "在 QASPER 同一文档及不同后续问题上比较针对当前查询的摘要和通用摘要，识别压缩交接的未来证据复用代价。",
+      "insight": "200 篇论文、6 档字数预算下，查询感知摘要在未见问题上的平均 F1 差为 -0.082（95% CI -0.094 至 -0.069），增大预算未消除差距。可借鉴同文档配对、未来查询延迟揭示及长程信息损失诊断；实验不代表所有动态交互。",
+      "url": "https://arxiv.org/abs/2612.16320",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的本论文代码或独立数据发布链接。"
+    },
+    {
+      "short": "SearchEvo",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "org": "KlingAI Research",
+      "recommended": "2026-12-11",
+      "published": "2026-12-09",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本；72 小时回溯",
+      "summary": "将开放网页搜索系统拆分为三个锁定评估层及四个可演化执行层，根据独立运行信号逐层归因并验证单层修改。",
+      "insight": "四个基准、三个冻结模型下，作者报告 DRACO 最高提升 10.1 分、端到端成本最多减少 57%，从 DRACO 迁移至 ResearchRubrics 最高提升 15.9 分。可借鉴固定评价环境及层级诊断；极值不是平均收益，开放网页动态性和裁判噪声仍限制复现。",
+      "url": "https://arxiv.org/abs/2612.15230",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的本方法公开代码或数据链接。"
+    },
+    {
+      "short": "SwiftMem",
+      "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+      "org": "Beihang University · Tencent Inc.",
+      "recommended": "2026-12-11",
+      "published": "2026-08-26",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；原始提交 08-26，12-11 新公告",
+      "summary": "利用纯文本记忆、轻量工具、记忆探测、标签查询增强和自适应子集选择控制不必要的记忆检索及输入开销。",
+      "insight": "LongMemEval 84.5% 对 AgeMem 78.6%，平均 QA 输入 6362 对 12797 token；BEAM 67.6 对 67.5。可借鉴准确率-成本联合优化；尚未专门验证有害个性化，BEAM 相对优势很小。",
+      "url": "https://arxiv.org/abs/2612.15525",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的公开代码或独立数据链接。"
+    },
+    {
+      "short": "Bidirectional Human-AI Collaboration",
+      "title": "Bidirectional human-AI collaboration in brain tumour assessment improves both expert human and AI agent performance",
+      "org": "University College London · National Hospital for Neurology and Neurosurgery 等；NVIDIA 未参与研究",
+      "recommended": "2026-12-11",
+      "published": "2026-12-10",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "Nature Communications 17, 12205 (2026)，正式发表",
+      "summary": "采用人类放射科医生/影像模型与有/无另一方支持的 2×2 设计，研究双向协作对脑肿瘤影像判断、置信校准和效率的影响。",
+      "insight": "11 名医生中 8 名在模型辅助后准确率提高；报告吞吐量从 79 升至 118 例/小时。可借鉴人机双向辅助和校准评估；为特定影像任务概念验证，不是 LLM 多轮临床代理或真实临床结局研究。",
+      "url": "https://doi.org/10.1038/s41467-026-79653-9",
+      "code": "https://github.com/jamesruffle/bidirectional-human-AI-collaboration-in-brain-tumour-imaging",
+      "data": "https://github.com/jamesruffle/bidirectional-human-AI-collaboration-in-brain-tumour-imaging",
+      "project": "",
+      "resourceNote": "GitHub 包含分析代码与去标识结果数据，原始影像受控访问；作者明确 NVIDIA 未参与研究。"
+    }
+  ]
+}
