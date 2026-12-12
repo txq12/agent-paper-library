@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "recommended": "2026-12-12",
+  "papers": [
+    {
+      "short": "FDABench2",
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "org": "Nanyang Technological University · Huawei 2012 Labs DataGallery Team · Independent Researcher",
+      "published": "2026-12-10",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；12 月 11 日公告",
+      "summary": "将数据智能体评测从独立查询扩展为持续工作负载，通过程序复用、数据空间理解和数据变化三类场景及受控经验条件，测量经验学习的效用与成本。",
+      "insight": "15 个数据空间、742 个查询、84 个工作负载；作者报告 Full 设置复用程序减少 81% 工具调用和 60% 成本，Lite 设置中 12/13 模型相对同空间无关经验提升 15–28 个准确率百分点。适合借鉴匹配经验对照与适用范围变化实验；企业数据任务不等同于个人偏好。",
+      "url": "https://arxiv.org/abs/2612.16865",
+      "code": "https://github.com/fdabench/FDABench2",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者在正文列出代码及数据仓库，仓库页面可访问，未独立运行或核验全部数据文件。",
+      "recommended": "2026-12-12"
+    },
+    {
+      "short": "Remembering Is Not Being Right",
+      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+      "org": "Nanyang Technological University · University of Texas at Dallas · Nanjing University · Shanghai University of Finance and Economics · Tsinghua University",
+      "published": "2026-12-07",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本；近 7 天回溯",
+      "summary": "通过固定事件流的 Vendor Onboarding 测试环境，将长程任务遗漏与错误状态应用分离，并干预上下文压缩及外部记录，诊断智能体对自身状态记录的依赖。",
+      "insight": "在编辑记录实验中，23/30 个被编辑案例的下一次相关行动沿用了篡改值，对照为 3/90。结构化记录与无记录的准确率差异在预设判据下未获稳健支持。应借鉴来源复核、固定事件流和配对干预；人工状态篡改不等同于自然用户偏好失效。",
+      "url": "https://arxiv.org/abs/2612.11030",
+      "code": "https://github.com/R0k1e/vendor-onboarding",
+      "data": "",
+      "project": "",
+      "resourceNote": "测试环境代码仓库页面已核实可访问，未运行复现。",
+      "recommended": "2026-12-12"
+    },
+    {
+      "short": "RaDaR",
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "org": "Tsinghua University · Beijing Tsinghua Changgung Hospital · Peking Union Medical College Hospital 等",
+      "published": "2026-12-09",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "Nature Medicine 正式发表，2026-12-09；近 7 天回溯",
+      "summary": "以真实病例与合成病例训练 32B 罕见病推理模型，并通过外部验证、回顾性队列与随机医生辅助试验评估诊断价值。",
+      "insight": "随机试验中相对于仅使用互联网搜索的医生，模型辅助组诊断准确率提高 21.4 个百分点（P<0.0001）。可借鉴真实临床辅助对照与外部验证；不是自主临床 Agent 的验证，回顾性提前提示不等于前瞻性缩短诊断时间。",
+      "url": "https://doi.org/10.1038/s41591-026-04765-0",
+      "code": "https://github.com/sczzz3/RaDaR",
+      "data": "",
+      "project": "https://huggingface.co/sczzz/RaDaR-32B",
+      "resourceNote": "期刊日期为已核实正式发表日期，未核实更早预印本。代码和模型页面可访问；试验评分数据由 NLM 目录登记（10.5281/zenodo.23294755），本次未直接打开 Zenodo；院内数据需申请。",
+      "recommended": "2026-12-12"
+    },
+    {
+      "short": "When Agent Responses Shape What Follows",
+      "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+      "org": "KRAFTON",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明 NeurIPS 2026 BiAlign Workshop oral（非主会，未独立核实）",
+      "summary": "基于真实游戏语音交互审计及重放，分析智能体自身历史不安全行为如何影响后续安全性，并评估历史修订干预。",
+      "insight": "在韩语历史的分层观察中，既往智能体不安全回应占比从 1–10% 增至超过一半时，部署模型安全回应率由 78.8% 降至 41.3%。理想化历史删改使该模型在相应测试中的安全回应率由 59.2% 升至 71.4%。相关性存在混杂，删改实验不能证明通用部署防御有效；可借鉴自身输出与用户压力分离。",
+      "url": "https://arxiv.org/abs/2612.17122",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实公开代码或生产交互数据下载。",
+      "recommended": "2026-12-12"
+    },
+    {
+      "short": "Eval Design Space",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "org": "Stanford University · Microsoft Research · Abridge Inc.",
+      "published": "2026-12-08",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；12 月 11 日公告",
+      "summary": "将生成式 AI 偏差审计拆解为多个评测设计因素，通过组合式反事实评测分析不同合理设计对研究结论的影响。",
+      "insight": "分析 40 篇论文、46 个设计维度，实施 762 次反事实评测；替代设计最多使 81% 的复现实验结论改变，部分设置的留出预测平均 R² 为 0.779。适合借鉴评测构念效度、敏感性分析和结论稳健性；结果来自简历筛选领域，不能直接外推至医疗或智能体。",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "code": "https://github.com/microsoft/eval-design-space",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者列出代码与数据仓库，页面可访问，未独立复现实验。",
+      "recommended": "2026-12-12"
+    },
+    {
+      "short": "EvidenceQuest",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "org": "Lamarr Institute for Machine Learning and Artificial Intelligence · Bonn-Aachen International Center for Information Technology · University of Bonn",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；12 月 11 日公告",
+      "summary": "构建巴西葡萄牙语多跳网页任务，使用离线网页快照、类型化确定性评分及闭卷筛查，分离搜索能力与环境波动。",
+      "insight": "120 个任务、26 个模型；300 个审核答案上评分器与人工一致率 99%；13 个模型无工具时仅答对 2.7% 的尝试。在线与离线得分相关系数为 0.99，但在线故障可使单一模型损失最多 15 分。适合构建可重放环境及裁判校验；数值答案和单一语言限制外推。",
+      "url": "https://arxiv.org/abs/2612.16826",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者报告发布任务、Harness、快照及轨迹，本次未独立核实资源入口可访问。",
+      "recommended": "2026-12-12"
+    }
+  ]
+}
