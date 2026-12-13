@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "recommended": "2026-12-13",
+  "papers": [
+    {
+      "short": "ErrorBook-RSI",
+      "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+      "org": "哈尔滨工业大学、腾讯",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "研究递归自我改进中新增正确答案与原有能力退化的双通道失衡。通过双账本记录应修复的回归和应保留的收益，进行针对性修复与噪声校准准入。",
+      "insight": "IMO-GradingBench 相对贪心选择提升3.6个百分点（8胜2平0负，p=0.0039）；同行评审三代实验回归减少4.0个百分点。可借鉴配对增益/损失与改进者独立评估；仍需更广任务和模型验证。",
+      "url": "https://arxiv.org/abs/2612.16674",
+      "code": "https://github.com/zampttt/rsi-recursion-audit",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库已核实可访问，未核实独立数据下载。"
+    },
+    {
+      "short": "When the Gain Is in the Ruler",
+      "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "org": "独立研究者、中国石油西南油气田公司",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "系统分析评分标准、标签归属、观察窗口及参考标签变动如何改变Agent评估结论，并通过受控LoRA实验研究评分准则如何进入模型参数。",
+      "insight": "213个工具调用样本放宽评分标准后命中127→168；396个匹配样本中准则、采样、模型家族造成的分歧率分别39.4%、13.1%、12.1%。适合设计评测敏感性与标签审计实验；工业内部数据限制外部复现。",
+      "url": "https://arxiv.org/abs/2612.16742",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实公开代码和数据。"
+    },
+    {
+      "short": "IPR",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "org": "UC Berkeley、Northeastern University、UC San Francisco",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "medical"
+      ],
+      "status": "arXiv v1；作者注明 NeurIPS 2026 LCFM Workshop 接收（未独立核实，非主会）",
+      "summary": "将多轮智能体失败建模为按轮次的可靠性问题，由独立干预Agent在潜在失败点插入反馈并局部重放轨迹。",
+      "insight": "DeepSeek-V3.2 在CRAFT-MD感染病任务中原始成功率27.0%，完整重试Best-of-5为52.6%，Mistral干预Best-of-5为56.9%；航空任务并非均优于完整重试。可借鉴生存曲线与等重试预算对照；离线已知失败点不等同在线检测。",
+      "url": "https://arxiv.org/abs/2612.17271",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码或数据。"
+    },
+    {
+      "short": "StackEvolve",
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "org": "美团 LongCat Team、浙江大学、Allen Institute for AI",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过异步探索与固定独立验证核心优化真实分布式AI系统，以同节点交错AB/BA测量、静态检查和回滚控制噪声与无效修改。",
+      "insight": "verl编码Agent强化学习配对实验整步加速2.32倍、按token归一化2.18倍；迁移至200步数学RL加速1.65倍且准确率匹配。值得借鉴固定评价环境与成本归一化；多GPU环境成本高，不能外推到所有集群。",
+      "url": "https://arxiv.org/abs/2612.16914",
+      "code": "",
+      "data": "",
+      "project": "https://chihaya-anon-chan.github.io/StackEvolve/",
+      "resourceNote": "项目页已核实，未核实独立代码与数据下载。"
+    },
+    {
+      "short": "RoMem",
+      "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+      "org": "东北大学（中国沈阳）",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027 接收（未独立核实）",
+      "summary": "将多Agent协作记忆按所有者存储，利用SegmentGraph与私有、双边及子团队经验摘要提供角色条件化检索。",
+      "insight": "MARBLE/MultiAgentBench与G-Memory总体平均67.94，超过最强基线5.69分；九种框架任务组合中八种最佳。可借鉴来源与访问范围显式建模；任务得分不等于隐私或安全保证。",
+      "url": "https://arxiv.org/abs/2612.17124",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码和数据。"
+    },
+    {
+      "short": "Search-Engine Bench",
+      "title": "Can Coding Agents Build Search Engines?",
+      "org": "中国科学技术大学、北京智源人工智能研究院、Stanford、CAS自动化所、中国人民大学、港科大、香港理工等",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "构建47项真实搜索系统开发与优化任务，分离公开验证与私有留出查询，同时约束功能、资源、时延和检索质量。",
+      "insight": "14种Agent配置中最高Score@1为52.7%，其他均低于50%，开放权重模型均低于30%。可借鉴固定资源预算、多目标评测与独立留出环境；模型与Harness配置耦合，不能直接归因于模型。",
+      "url": "https://arxiv.org/abs/2612.16984",
+      "code": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+      "data": "",
+      "project": "https://search-engine-bench.github.io/",
+      "resourceNote": "代码及项目页已核实，基准任务通过项目页访问，未独立核实所有数据文件。"
+    },
+    {
+      "short": "ATLAS",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "org": "Carnegie Mellon University、National Yang Ming Chiao Tung University",
+      "recommended": "2026-12-13",
+      "published": "2026-12-10",
+      "grade": "A",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明 SLT 2026 接收（未独立核实）",
+      "summary": "在ESPnet3上实现自主提出实验、执行调试、积累经验的低资源语音识别研究循环，并与Optuna及人工调参比较。",
+      "insight": "七种语言中四种的词错误率距最佳非Agent结果不超过5 WER点；在受控实验中与Optuna达到相近WER并恢复可诊断执行错误。可借鉴实验日志与经验双存储；单次运行及静默语义错误限制结论。",
+      "url": "https://arxiv.org/abs/2612.17287",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称工作流开源，暂未独立核实专属代码和数据链接。"
+    }
+  ]
+}
