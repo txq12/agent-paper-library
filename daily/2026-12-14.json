@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "recommended": "2026-12-14",
+  "papers": [
+    {
+      "short": "Beyond Recall",
+      "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+      "org": "中国科学院自动化研究所、中国科学院大学、北京中关村学院、Microsoft Research Asia、Cloudspace Technology",
+      "recommended": "2026-12-14",
+      "published": "2026-12-11",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 AAAI-27 Main Track 接收，未独立核实会议名单",
+      "summary": "构建跨会话图像、视频和文档的长期记忆评测，覆盖检索、推理及管理11项能力。",
+      "insight": "完整证据访问率平均70.0%，完整访问样本答对率平均40.7%；适合分离证据访问与使用失败，但不直接衡量有害个性化。",
+      "url": "https://arxiv.org/abs/2612.18117",
+      "code": "https://github.com/Moritze-Chenyu/BeyondRecall",
+      "data": "https://huggingface.co/datasets/Moritze-Chenyu/BeyondRecall",
+      "project": "https://beyond-recall.github.io/",
+      "resourceNote": "代码、数据和项目页面均已核实可访问。"
+    },
+    {
+      "short": "VEL",
+      "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+      "org": "中国科学技术大学、美团、新加坡国立大学",
+      "recommended": "2026-12-14",
+      "published": "2026-12-11",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "以跨回合可验证任务进展构建经验引导奖励 EGAR，联合优化经验提炼与任务执行。",
+      "insight": "四个基准从首次到第三次尝试平均相对改善49.3%；可借鉴跨回合信用分配及跨任务迁移，但依赖可验证进展，不能据此认定递归改进能力无限提升。",
+      "url": "https://arxiv.org/abs/2612.18128",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码或数据链接。"
+    },
+    {
+      "short": "Clinical AI Multi-Turn Safety",
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "org": "Harrisburg University of Science and Technology",
+      "recommended": "2026-12-14",
+      "published": "2026-12-11",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 FAccT 审稿中",
+      "summary": "构建495条合成医疗内部工作流对话，研究多轮交互中的隐私和文档边界，比较固定 rubric 下的自动裁判及人工审核。",
+      "insight": "100条自适应对话中两个裁判给出44%与64%的失败率；38条人工审核样本一致率86.8%。适合研究评价敏感性；仅两种模型且人工审核由作者完成，不代表实际临床风险。",
+      "url": "https://arxiv.org/abs/2612.18852",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文给出仓库链接，但未能独立访问。"
+    },
+    {
+      "short": "HarnessKG",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "org": "University of Porto、SYSTEC-ARISE",
+      "recommended": "2026-12-14",
+      "published": "2026-12-11",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv v1；作者注明 AAAI-27 接收论文扩展版，未独立核实",
+      "summary": "固定模型权重，通过候选超图记忆的变异、重组、验证和选择优化外部知识。",
+      "insight": "三任务平均54.0%，MCE 51.4%，作者不宣称该平均差异显著；相对 ACE 平均提升11.4个百分点。适合验证记忆结构与跨模型复用，不能直接推断个人记忆的长期安全性。",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码或数据链接。"
+    },
+    {
+      "short": "ResearchWorld",
+      "title": "ResearchWorld: Evaluating and Improving AI Research Agents",
+      "org": "KAUST",
+      "recommended": "2026-12-14",
+      "published": "2026-12-06",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v3 预印本；2026-12-10 更新，12-14 替换公告",
+      "summary": "以事件驱动角色组织自主科研，将角色状态与可替换执行者分离，利用检查点替换评估局部贡献并提炼技能。",
+      "insight": "10项任务的自动论文评审得分6.77，Claude Code 为6.92；另有完整研究产物比较。适合借鉴角色级干预和科研产物审计；任务数有限且评审器存在误差。",
+      "url": "https://arxiv.org/abs/2612.09905",
+      "code": "https://github.com/a-green-hand-jack/ResearchWorld",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库页面已核实，未单独核实数据下载。"
+    },
+    {
+      "short": "Temporal Dynamics of Topical Relevance",
+      "title": "Temporal Dynamics of Topical Relevance",
+      "org": "TH Köln、GESIS、Heinrich Heine University Düsseldorf",
+      "recommended": "2026-12-14",
+      "published": "2026-12-11",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 ECIR 2027 Full Paper，未独立核实",
+      "summary": "通过跨时间搜索快照和人工相关性标注研究动态信息需求，比较LLM合成标签的时间敏感性。",
+      "insight": "动态主题一天后平均47.5%搜索结果被替换，60%评估项目至少一次改变相关性等级；三种LLM未能重现人工标签变化。适合动态检索和证据失效评估；主题规模有限，不直接评估端到端Agent。",
+      "url": "https://arxiv.org/abs/2612.18447",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文给出资源仓库链接，但本次未能独立访问。"
+    }
+  ]
+}
