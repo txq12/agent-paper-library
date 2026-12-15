@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "recommended": "2026-12-15",
+  "papers": [
+    {
+      "short": "DxSkill",
+      "title": "DxSkill: How Feedback Shapes Clinical Agents' Learning from Experience",
+      "org": "UT Austin; Microsoft; Georgia Institute of Technology",
+      "published": "2026-12-12",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "连续病例中冻结模型权重，比较五类反馈并更新诊断技能。Qwen无技能77.5%，仅反思28.2%，正确诊断反馈86.9%，技能感知教师建议89.1%。",
+      "insight": "250例学习、400例独立测试，冻结技能评估；单句删除使检验工具访问率从54.4%升至98.8%。仅四种疾病的回顾性诊断，未验证治疗效果。",
+      "url": "https://arxiv.org/abs/2612.20113",
+      "code": "https://github.com/jiaweixu98/DxSkill-Feedback",
+      "resourceNote": "代码页面已核实；MIMIC衍生数据受访问协议限制。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "MUG",
+      "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+      "org": "Independent Researcher (论文署名)",
+      "published": "2026-12-05",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "search",
+        "medical"
+      ],
+      "status": "arXiv v2 预印本（2026-12-13更新）",
+      "summary": "将上下文准入拆分为影响幅度与可靠性。MedQA与PubMedQA实验表明答案改变不代表收益为正，污染比例约0.49时移动与收益的相关性过零。",
+      "insight": "需要独立估计效用符号；模型自身信号不能可靠识别负效用。部分设置下额外探针增加总输入成本，未验证长期个人记忆。",
+      "url": "https://arxiv.org/abs/2612.09200",
+      "code": "https://github.com/PKM100/mug",
+      "resourceNote": "代码页面已核实；未核实独立数据下载入口。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "RSI-Drift",
+      "title": "RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?",
+      "org": "Shanghai Jiao Tong University; Pegasus",
+      "published": "2026-12-14",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本；WWW 2027 模板不构成录用证据",
+      "summary": "165个多轮任务，构造稳定与静默变化的配对环境；八种模型中闭源模型稳定环境准确率91–100%，变化后41–60%。",
+      "insight": "共享检查点控制历史经验，区分显式报错和静默变化；递归更新未完全恢复性能。模拟API不等于真实长期部署。",
+      "url": "https://arxiv.org/abs/2612.21771",
+      "code": "",
+      "resourceNote": "作者声明代码与数据位于 https://github.com/SAIL-Research-Lab/RSI-Drift；未独立访问成功。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "Onus",
+      "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+      "org": "KAUST; UT Austin; AIDAChip",
+      "published": "2026-12-13",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "多裁判提出修改，配对统计检验与负对照决定准入。126项工业评估的重采样中单候选择优的噪声误接纳率30%，Onus为0.07%。",
+      "insight": "分离候选提出与最终准入，报告差异样本量与多重比较风险。工业数据仅部分有原始记录，事后重分析，未证明留出收益；公开AnalogCoder实验未接受候选。",
+      "url": "https://arxiv.org/abs/2612.21080",
+      "code": "https://github.com/AIDAChip-Inc/Onus",
+      "resourceNote": "代码页面可访问；工业原始记录不公开。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "DISC",
+      "title": "Retrieval-Optimal is not Knowledge-Optimal: Disentangled Agentic Search with Confidence Shaping",
+      "org": "Beijing Institute of Technology; Nanyang Technological University; Singapore Management University",
+      "published": "2026-12-13",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027 Main Track 接收，未独立核实",
+      "summary": "解耦检索与知识推理策略，以置信度增量塑形检索奖励；四项多跳QA的F1分别为55.8、52.5、34.9、64.2。",
+      "insight": "同前缀分支DPO偏好对与证据充分性估计值得借鉴；更换检索器仍有下降，部分对照引用原文。未验证个人记忆负效用。",
+      "url": "https://arxiv.org/abs/2612.20834",
+      "code": "",
+      "resourceNote": "作者声明代码与日志 https://github.com/zuochao912/Disc；未独立访问成功。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    },
+    {
+      "short": "Longitudinal Memory Propagation",
+      "title": "Longitudinal memory propagation in consumer health AI",
+      "org": "Stanford University School of Medicine",
+      "published": "2026-12-14",
+      "grade": "专项关注",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "medical",
+        "harness"
+      ],
+      "status": "npj Digital Medicine；同行评审 Perspective，在线早期版本",
+      "summary": "提出消费级健康AI长期记忆传播的安全研究议程，讨论跨上下文影响、诊断锚定、跨会话谄媚与偏差累积，区分准确性、相关性及安全效用。",
+      "insight": "适合作为医学长期记忆安全研究背景和构念定义参考；未生成或分析新数据，不提供新实验或防御验证。",
+      "url": "https://doi.org/10.1038/s41746-026-03707-x",
+      "code": "",
+      "resourceNote": "期刊Perspective，原文声明无新数据。",
+      "recommended": "2026-12-15",
+      "data": "",
+      "project": ""
+    }
+  ]
+}
