@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "papers": [
     {
       "short": "HarnessTax",
@@ -1975,6 +1975,180 @@
       "recommended": "2026-12-15",
       "data": "",
       "project": ""
+    },
+    {
+      "short": "DiME",
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "org": "AstraZeneca; University of Oxford; Pathos AI; University College London; University of Edinburgh; University of Cambridge",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "冻结模型，通过无答案标签的可靠性评分、经验筛选、原则抽象与记忆治理积累生物医学研究方法。",
+      "insight": "BioMysteryBench 上 DeepSeek 从67.8%升至76.7%；混合任务流中完整治理优于无治理，但各组件的独立效果并未充分识别，临床或靶点因果效益仍待验证。",
+      "url": "https://arxiv.org/abs/2612.24873",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码计划随最终版本发布；AzBioBench 未公开。"
+    },
+    {
+      "short": "SkillSkepticBench",
+      "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+      "org": "Trine University; National University of Singapore; Columbia University",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "构建35组指令和技能文本完全相同、仅环境适用条件改变的任务对，通过预注册七臂实验检验技能准入。",
+      "insight": "预注册主假设未获支持：Haiku +12 pp（校正p=0.0625），DeepSeek −8 pp（p=0.3335）；修复Harness缺陷后探索性协同效应未复现。适合借鉴机制对照与评测审计，任务规模有限。",
+      "url": "https://arxiv.org/abs/2612.23635",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者计划发表后发布任务、日志及代码。"
+    },
+    {
+      "short": "CertMem",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "org": "Zhejiang University; Nanyang Technological University; Hong Kong Polytechnic University",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "用事实版本、部分优先序和依赖规则建模冲突记忆，只有所有优先修复一致时才返回确定答案。",
+      "insight": "三基准、两Harness、三模型评估；FC-PO长上下文错误率低于3%。形式保证依赖抽取和规则正确，不能直接解决真实偏好的过度应用。",
+      "url": "https://arxiv.org/abs/2612.24625",
+      "code": "https://github.com/EonHao/CertMem",
+      "data": "https://github.com/EonHao/CertMem",
+      "project": "",
+      "resourceNote": "仓库及数据、测试、结果目录已核实；未运行复现。"
+    },
+    {
+      "short": "MemForage",
+      "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+      "org": "Zhejiang University; Taobao & Tmall Group of Alibaba; Hangzhou Dianzi University",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027，未独立核实录用",
+      "summary": "分层情景记忆保留原始对话，强化学习控制多轮检索、工作记忆整理及停止。",
+      "insight": "Qwen-2.5-7B 在LongMemEval零样本总体60.2%，Memory-R1为57.8%；可借鉴证据充分性及检索成本奖励，但未专门评估有害个性化。",
+      "url": "https://arxiv.org/abs/2612.23512",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立公开代码及数据入口。"
+    },
+    {
+      "short": "PACE",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "org": "Qwen Large Model Application Team, Alibaba; Hunan University; Lanzhou University; Shanghai Jiao Tong University; Nanjing University; Zhejiang University",
+      "recommended": "2026-12-16",
+      "published": "2026-12-14",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "按错误类型的近期学习进展及策略漂移选择历史失败前缀，联合局部与完整rollout及技能自蒸馏训练。",
+      "insight": "Qwen3-4B三基准总体73.79%，OPID为66.43%；适合借鉴动态失败经验调度，依赖环境状态可恢复与错误诊断质量。",
+      "url": "https://arxiv.org/abs/2612.23090",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立公开代码或数据。"
+    },
+    {
+      "short": "RSI-Index",
+      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "org": "University of Hong Kong; Chinese University of Hong Kong; Central South University; Institute of Computing Technology, CAS; University of Chinese Academy of Sciences; Cornell University; Hong Kong University of Science and Technology",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "统一104个长程任务、13个基准的异构执行及隔离验证，构建可版本化的RSI评价指数。",
+      "insight": "7种模型、728次运行；总体排名掩盖单项30–50分差异，扩大预算平均收益有限。该指数评估研发与改进能力，不等同于二阶递归改进的直接证明。",
+      "url": "https://arxiv.org/abs/2612.23623",
+      "code": "",
+      "data": "",
+      "project": "https://rsi-index.sh/",
+      "resourceNote": "官方项目页可访问；作者声明的GitHub仓库未能独立访问。"
+    },
+    {
+      "short": "CPGAgent",
+      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
+      "org": "Zhejiang University; Boston University; Southern Medical University; Sun Yat-sen University（原文明确列出机构）",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将临床指南编码为随患者状态动态激活的记忆槽，作为多模态临床轨迹规划的控制逻辑。",
+      "insight": "106例共同资格集，队列加权轨迹分51.289，同骨干文本RAG对照48.384；指南跨版本迁移并非全部改善，未证明真实临床结局。",
+      "url": "https://arxiv.org/abs/2612.23986",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "匿名资源页可打开但未能读取文件内容，暂不标记为已验证代码或数据。"
+    },
+    {
+      "short": "SciHelix",
+      "title": "SciHelix: Role-Aware Evidence Routing for Heterogeneous Knowledge Composition in Scientific Agents",
+      "org": "Zhejiang University of Science and Technology; Zhejiang Key Laboratory of Biomedical Intelligent Computing Technology; Pryos Intelligent Technology Co., Ltd.",
+      "recommended": "2026-12-16",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "基于资源输入输出角色匹配与配对执行监督，识别计划中缺失的互补证据并选择性补充。",
+      "insight": "21,840次配对运行修复511次、退化119次，总体47.72%至49.51%；总token增加46.4%。适合借鉴增益与退化联合评价，不能只报告平均收益。",
+      "url": "https://arxiv.org/abs/2612.24405",
+      "code": "https://github.com/ZUST-BIT/SciHelix",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库含复现脚本及记录；未独立运行或核查完整数据下载。"
     }
   ]
 }
