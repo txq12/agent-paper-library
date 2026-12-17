@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "recommended": "2026-12-17",
+  "papers": [
+    {
+      "short": "NavRSI",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "org": "University of California, Santa Barbara; University of California, Santa Cruz; Emory University; University of Pennsylvania",
+      "published": "2026-12-16",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "以动态 Pareto 前沿选择优化方向，并以 NavSkill 提炼各目标成功与失败经验，局部修改 Harness。",
+      "insight": "AgentDyn 的 Qwen3.5-9B 综合指标由基础 Harness 1.15 升至 1.50，最强对照 1.40；适合借鉴多目标前沿搜索。测试前沿选优不等同于独立部署选型。",
+      "url": "https://arxiv.org/abs/2612.25663",
+      "code": "https://github.com/UCSB-AI/NavRSI",
+      "data": "",
+      "project": "https://navrsi.github.io/",
+      "resourceNote": "项目页及代码库可访问；未独立运行。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "MUTE",
+      "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+      "org": "The Hong Kong Polytechnic University; Ant Group; PolyU Research Centre for Privacy and Security Technologies in Future Smart Systems",
+      "published": "2026-12-15",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "medical"
+      ],
+      "status": "arXiv v1；作者注明 USENIX Security 2027 接收，未独立核实会议名单",
+      "summary": "通过统一净化上下文策略协同控制外部记忆和适配模型参数两条信息保留路径，以降低目标泄露并保留非目标效用。",
+      "insight": "LongMemEval QA、Qwen3-8B-base 原始及改写遗忘查询披露率为6.50%和7.25%，保留查询准确率97.50%和97.00%；未见保留查询表现下降。可借鉴路径隔离实验，不等同于过度个性化防御。",
+      "url": "https://arxiv.org/abs/2612.25873",
+      "code": "https://github.com/XiaoyuXU1/MUTE_unlearning",
+      "data": "",
+      "project": "https://xiaoyuxu1.github.io/MUTE_project/",
+      "resourceNote": "代码与项目页可访问；Zenodo 数据链接未能独立访问。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "My Mom Is Not Your Mom",
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+      "org": "Jar",
+      "published": "2026-12-16",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过说话人相对指称与显式指称的配对历史评测，分离记忆写入中的实体错误合并和读取失败。",
+      "insight": "120对历史中 Graphiti 写入错误为39对3，差异30个百分点；固定读者也可能犯错。适合借鉴说话人归属标注、预注册及写读分离，措辞干预同时增加了人名。",
+      "url": "https://arxiv.org/abs/2612.25673",
+      "code": "https://github.com/jarkeeper/my-mom-is-not-your-mom",
+      "data": "https://github.com/jarkeeper/my-mom-is-not-your-mom",
+      "project": "",
+      "resourceNote": "仓库包含数据、原始结果、评测和预注册；仍有人工审计未完成。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "We Told It Not to Trust Itself",
+      "title": "We Told It Not to Trust Itself, and It Did Anyway: Models Follow What Is Served Over What Is Written",
+      "org": "Korea Institute of Energy Technology (KENTECH)",
+      "published": "2026-10-22",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本；12月17日新公告",
+      "summary": "通过控制冲突记忆来源、日期、提示规则及上下文可见性，比较软指令和实际证据准入的作用。",
+      "insight": "七种开放模型中，删除冲突记录比标签或优先规则中较好的方案多提升11.9–27.6个百分点；盲目删除正确助手记录也有代价。适合借鉴内容可见性与应用规则对照。",
+      "url": "https://arxiv.org/abs/2612.25252",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实公开代码与数据。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "EnterpriseSaga",
+      "title": "EnterpriseSaga: A Billion-Token Benchmark for Evidence Retrieval and Reasoning over Evolving Enterprise Knowledge",
+      "org": "Causal Dynamics Lab; Emory University; Microsoft",
+      "published": "2026-10-20",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；12月17日新公告",
+      "summary": "构建跨12类企业系统、18个月的合成历史语料与带充分证据集合的问答，以评估多跳检索及综合覆盖。",
+      "insight": "966题、12.13亿token；Bash Agent综合45.85，金证据参考96.17。多跳与综合任务排名不同，金证据参考使用有利证据集选择且部分超预算。适合借鉴规模与干扰隔离。",
+      "url": "https://arxiv.org/abs/2612.25235",
+      "code": "",
+      "data": "https://enterprisesaga-leaderboard.onrender.com/",
+      "project": "https://enterprisesaga-leaderboard.onrender.com/",
+      "resourceNote": "官网提供580题开放集、386题盲测集及语料下载入口；未下载核验压缩包。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "C2Align",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "org": "Cornell University; Carnegie Mellon University",
+      "published": "2026-10-12",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "status": "NeurIPS 2026（官方下载列表核实）；12月17日arXiv新公告",
+      "summary": "结合任务同质与临床任务启发的多智能体分支，优化风险区分与概率校准。",
+      "insight": "Qwen3-Max心衰任务AUROC 0.9927、ECE 0.0294，对照最优分别0.9806、0.0428；跨模型校准并非每项最优。适合联合报告区分度、校准与外部验证，尚非前瞻临床试验。",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "code": "https://github.com/HelloZicky/C2Align",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库可访问；患者级数据受限。",
+      "recommended": "2026-12-17"
+    },
+    {
+      "short": "TRIDENT",
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "org": "Shanghai Jiao Tong University; The University of Electro-Communications; Shenzhen University of Advanced Technology",
+      "published": "2026-11-05",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust",
+        "harness"
+      ],
+      "status": "NeurIPS 2026（官方下载列表核实）；12月17日arXiv新公告",
+      "summary": "将检索后证据支持验证视为选择后推断，基于固定选择协议、共形校准和多重检验构建证据证书，并另设低成本选择模式。",
+      "insight": "三项多跳数据的六个协议下审计错误证书点估计1.60%–8.33%，目标10%；部分置信区间超过目标且证书覆盖有限。适合借鉴选择条件下的风险校准，效率模式不提供相同保证。",
+      "url": "https://arxiv.org/abs/2612.25259",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者声明代码已发布，但仓库未能独立访问。",
+      "recommended": "2026-12-17"
+    }
+  ]
+}
