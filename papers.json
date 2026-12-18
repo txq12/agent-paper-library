@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "papers": [
     {
       "short": "HarnessTax",
@@ -2301,6 +2301,115 @@
       "project": "",
       "resourceNote": "作者声明代码已发布，但仓库未能独立访问。",
       "recommended": "2026-12-17"
+    },
+    {
+      "short": "VERGE-Mem",
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "org": "西安交通大学；Vanderbilt University；中山大学",
+      "recommended": "2026-12-18",
+      "published": "2026-12-17",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将历史失败经验复用建模为行动条件化干预；通过配对重放验证修复、独立验证只读探针，训练轻量控制器选择保留、探测或修订行动。",
+      "insight": "四项基准主要指标较 SkillForge 平均提高4.6个百分点，作者报告推理Token平均减少37%。高相似度记忆仍有41.1%的提醒导致退化或只增加成本。可借鉴行动级反事实监督与风险预算；未专门验证个人偏好。",
+      "url": "https://arxiv.org/abs/2612.27839",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的公开代码或数据链接。"
+    },
+    {
+      "short": "EviMem",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "org": "University of Florida",
+      "recommended": "2026-12-18",
+      "published": "2026-12-16",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1；作者声明 ICHI 2027 接收，未独立核实",
+      "summary": "将病例经验形成和跨患者复用资格验证分离；在患者互斥队列中比较有无记忆的诊断结果，依据收益、伤害及不确定性准入，并仅允许适用的已激活记忆指导问诊。",
+      "insight": "500例留出合成病例三次运行，准确率61.87%，无记忆55.13%，相对无记忆增益95%配对bootstrap区间[3.80,9.73]个百分点。可借鉴独立资格验证和当前患者证据约束；未进行真实临床验证。",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "code": "",
+      "data": "https://huggingface.co/datasets/AQ-MedAI/MedDialogRubrics",
+      "project": "",
+      "resourceNote": "已核实原始基准数据页；作者称代码将在发表后公开，未找到现有代码。"
+    },
+    {
+      "short": "acumen",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "org": "Stanford University；NVIDIA；scverse；Helmholtz Munich；Technical University of Munich；Broad Institute of MIT and Harvard",
+      "recommended": "2026-12-18",
+      "published": "2026-12-16",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "medical"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "基于训练、验证、测试任务及多模型执行反馈，迭代优化专业Python包技能，同时测量技能加载率、任务成功率和成本。",
+      "insight": "在组学工具decoupler上，Fable优化的技能使七种执行模型平均留出成功率从54%升至93%；Astra优化为62%。Wiki记忆未显示显著增益。可借鉴技能加载与执行效果解耦、跨模型独立测试；只验证一个软件包。",
+      "url": "https://arxiv.org/abs/2612.27552",
+      "code": "https://github.com/scverse/acumen",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库页面已核实；未单独核实独立数据下载。"
+    },
+    {
+      "short": "Clinical Arena",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "org": "King’s College London；Royal College of General Practitioners；UCL；NHS相关机构；CogStack；Cleveland Clinic London等",
+      "recommended": "2026-12-18",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "search",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "随机交叉试验比较医生使用检索临床指南的AI助手与手动检索相同指南的速度、准确性、安全性。",
+      "insight": "156名医生、842份答案；完全正确比例58%对46%，不安全答案3.3%对7.6%。46%答案缺失计时；模拟病例、试验未注册，不能推断实际患者结局。可借鉴交叉设计、盲法评分及安全性评价。",
+      "url": "https://arxiv.org/abs/2612.29127",
+      "code": "",
+      "data": "https://github.com/sthio90/clinical-arena-protocol",
+      "project": "",
+      "resourceNote": "已核实研究方案、统计分析计划、病例和评分规则仓库；未核实助手代码或原始逐条结果。"
+    },
+    {
+      "short": "LiveSurvey",
+      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+      "org": "Amazon Web Services",
+      "recommended": "2026-12-18",
+      "published": "2026-12-16",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1；作者声明 AAAI 2027 接收，未独立核实",
+      "summary": "用带类型的论文关系图组织综述结构与证据溯源，新增文献时仅重写受影响部分。",
+      "insight": "ResearchQA平均rubric覆盖0.591对最强基线0.566；单次更新约用完整重生成4%的Token及四分之一时间。适合借鉴持续文献检索与局部更新，但依赖自动评价，图关系错误与长期累积风险仍需验证。",
+      "url": "https://arxiv.org/abs/2612.27329",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者声明GitHub仓库，但本次无法独立访问；未填写已验证资源。"
     }
   ]
 }
