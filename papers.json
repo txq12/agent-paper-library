@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "papers": [
     {
       "short": "HarnessTax",
@@ -2410,6 +2410,113 @@
       "data": "",
       "project": "",
       "resourceNote": "作者声明GitHub仓库，但本次无法独立访问；未填写已验证资源。"
+    },
+    {
+      "short": "VAM",
+      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "org": "Samsung Research America; Samsung Electronics (Korea)",
+      "published": "2026-12-17",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；作者注明 ICLR 2027，官方名单未独立核实",
+      "summary": "从历史执行轨迹中估计记忆出现与缺席时的效用差，结合估值可靠性评估实现低开销选择。",
+      "insight": "183个留出ALFWorld任务中结构匹配下成功率95.3%，纯文本匹配83.2%；观察性估值的边际效用解释依赖上下文可比性，不能直接当作因果效应。",
+      "url": "https://arxiv.org/abs/2612.29081",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立公开代码和数据。",
+      "recommended": "2026-12-19"
+    },
+    {
+      "short": "FaithProfile-Bench",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "org": "香港理工大学及深圳研究院；LightSpeed；香港中文大学（深圳）；昆士兰大学",
+      "published": "2026-12-17",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明 KDD 2027 Dataset and Benchmark Track 接收，官方名单未独立核实",
+      "summary": "构建1021份用户画像及细粒度证据标注，使用时间反转对照评估画像的时序忠实性。",
+      "insight": "推荐排序收益不能替代画像忠实性评价；CTF时序错误检测F1为0.705。可借鉴过度概括与时序错误标注；未直接评估真实偏好在当前决策中的不当使用。",
+      "url": "https://arxiv.org/abs/2612.28814",
+      "code": "https://github.com/ShawnChenn/FaithProfileBench",
+      "data": "https://huggingface.co/datasets/chrisCCC/FaithProfile",
+      "project": "",
+      "resourceNote": "代码和数据页面已核实可访问，未运行复现。",
+      "recommended": "2026-12-19"
+    },
+    {
+      "short": "Model Specializer",
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "org": "Google Research",
+      "published": "2026-12-15",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v2（2026-12-17）；2026-12-18官方研究介绍",
+      "summary": "以状态门控验证数据划分、指标和基线，自动选择提示优化或监督微调，并审计研究方法。",
+      "insight": "150次对抗模拟用户实验中回应审计将失败率从15%降至5%；50次主要任务运行中76%改善留出表现。适合借鉴研究设计审计，不证明二阶递归自我改进。",
+      "url": "https://arxiv.org/abs/2612.25603",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "官方介绍已核实；未找到公开完整实现及独立数据。",
+      "recommended": "2026-12-19"
+    },
+    {
+      "short": "ClinTRACE",
+      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+      "org": "University of Illinois Urbana-Champaign; Allegheny Health Network; Drexel University College of Medicine; Baylor College of Medicine; University of Arizona College of Medicine; 独立研究者",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "从真实病例的多专家讨论中构造时间对齐推理轨迹，评估证据逐步揭示时的诊断、行动和假设更新。",
+      "insight": "1464个公开来源病例、84044个推理步骤及184个非公开评测病例；领先模型Top-5诊断准确率76.7%，推理全面性33.3%。可借鉴过程评测与证据时间控制；专家轨迹不是唯一合理路径。",
+      "url": "https://arxiv.org/abs/2612.29148",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称公开来源数据须申请，项目页面本次未能独立访问，未核实代码。",
+      "recommended": "2026-12-19"
+    },
+    {
+      "short": "Yuanbao Search",
+      "title": "From Relevance to Utility: Yuanbao Search for LLM Agents",
+      "org": "Tencent Inc.; Wuhan University",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1 技术报告",
+      "summary": "以查询专属Rubric统一检索、排序与集合选择的效用监督，联合考虑覆盖、权威性、新鲜度与冗余冲突。",
+      "insight": "14天5%生产流量A/B测试中检索、排序、选择分别提升GSB 1.92%、4.89%、6.85%，全流程提升11.30%。可借鉴集合级效用及组件非加性；工业数据不便独立复现。",
+      "url": "https://arxiv.org/abs/2612.29115",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实公开完整代码或数据。",
+      "recommended": "2026-12-19"
     }
   ]
 }
