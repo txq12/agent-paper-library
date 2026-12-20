@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "papers": [
     {
       "short": "HarnessTax",
@@ -2517,6 +2517,135 @@
       "project": "",
       "resourceNote": "未核实公开完整代码或数据。",
       "recommended": "2026-12-19"
+    },
+    {
+      "short": "MemDirector",
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "org": "北京交通大学；美的集团AI研究中心；澳门城市大学；解放军总医院大数据中心",
+      "recommended": "2026-12-20",
+      "published": "2026-12-17",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过可学习路由器为每个实例选择写入、冲突、主题、检索、融合及回答六项结构化记忆策略，使用效用选出的教师示范与GRPO训练路由器。",
+      "insight": "完整MemoryAgentBench的120个实例上，分支宏平均0.4503，最强复现基线Mem0为0.2753；固定回答策略后降至0.1552。比较为系统级而非同骨干控制，尚未专门评估有害个性化。",
+      "url": "https://arxiv.org/abs/2612.29028",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接。"
+    },
+    {
+      "short": "CRISP",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "org": "RWTH Aachen University；University Hospital RWTH Aachen；Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "recommended": "2026-12-20",
+      "published": "2026-12-17",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "medical"
+      ],
+      "status": "arXiv v1；作者注明ICLR 2027接收，未独立核实",
+      "summary": "提出长度与风格匹配的推理干预，以及重放有效性和干预有效性两项检查，防止将测量伪差解释为推理忠实性。",
+      "insight": "15个模型、9个基准共135种组合，128 Token预算下30种未通过重放检查、另26种未通过干预检查；22个重测的失败组合在4096 Token下均通过重放检查。适合借鉴有效性审计，估计仍依赖干预生成器与重放设定。",
+      "url": "https://arxiv.org/abs/2612.29399",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文声明提供分析代码，所列GitHub链接本次未能独立访问；未核实独立数据。"
+    },
+    {
+      "short": "TriLoupe",
+      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "org": "新加坡国立大学；湖南大学；深圳大学；中山大学；Cornell University",
+      "recommended": "2026-12-20",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "结合图像、DNA和分类学文本渐进取证，基于版本、轨迹、得分组成的演化历史图优化工具和技能，并在证据支持的分类层级停止。",
+      "insight": "8轮演化后，图像、DNA及配对查询的联合得分相较初始Harness分别相对提高72.71%、10.26%、27.68%。固定198个演化查询，测试时冻结Harness。发现任务为时间切分模拟，不代表真实新物种发现。",
+      "url": "https://arxiv.org/abs/2612.29210",
+      "code": "",
+      "data": "",
+      "project": "https://jiaweiwang-ai.github.io/Triloupe/",
+      "resourceNote": "项目主页可访问；未核实独立代码和BIOSCAN-Nova下载入口。"
+    },
+    {
+      "short": "Continuous User Memory",
+      "title": "Quantifying Modality Contribution in Continuous User Memory",
+      "org": "MacPaw AI&Research；Ukrainian Catholic University；Lviv Polytechnic National University",
+      "recommended": "2026-12-20",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "对比桌面屏幕、OCR、无障碍树与交互元数据的记忆贡献，并比较压缩和时间感知的命题合并策略。",
+      "insight": "12模型、13会话；无合并平均Soft F1为0.446，时间感知合并为0.438，简单去重为0.288。参考画像由模型生成，不是穷尽人工真值；未评估实际下游决策。",
+      "url": "https://arxiv.org/abs/2612.29118",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接。"
+    },
+    {
+      "short": "LexBench-Web-Fetch",
+      "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+      "org": "Lexmount AI；清华大学",
+      "recommended": "2026-12-20",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；审稿中",
+      "summary": "在实时网页上通过任务特定验收规则分别验证请求成功与内容交付成功，覆盖532项八类网页获取任务。",
+      "insight": "Moli与Chromium请求成功率均97.37%，但任务成功率分别75.56%和58.65%。适合隔离工具执行与有效证据获取，实时网站变化限制完全可复现性。",
+      "url": "https://arxiv.org/abs/2612.28703",
+      "code": "https://github.com/lexmount/webstone",
+      "data": "https://huggingface.co/datasets/Lexmount/LexBench-Web-Fetch",
+      "project": "",
+      "resourceNote": "代码与数据页面已核实可访问，未独立运行。"
+    },
+    {
+      "short": "Medical Evidence Graphs",
+      "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+      "org": "Truveta",
+      "recommended": "2026-12-20",
+      "published": "2026-12-10",
+      "grade": "A",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "以带原始临床记录出处的笔记、患者、队列、历史调查四层记忆图支持跨问题复用，证据不足时回查原始记录。",
+      "insight": "9个人群问题的患者级F1从0.489升至0.585，查询阶段中位时延与Token分别下降61%和63%；LongHealth 30题两组均27题匹配参考。节省不含预热成本，样本较少，非临床结局验证。",
+      "url": "https://arxiv.org/abs/2612.17673",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接。"
     }
   ]
 }
