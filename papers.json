@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "papers": [
     {
       "short": "HarnessTax",
@@ -2646,6 +2646,154 @@
       "data": "",
       "project": "",
       "resourceNote": "未找到已核实的独立代码及数据链接。"
+    },
+    {
+      "short": "MedCOBE",
+      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "org": "Yonsei University；Seoul National University；University of California, Irvine",
+      "recommended": "2026-12-21",
+      "published": "2026-12-18",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "在模型已具备足够临床知识的病例上模拟医生与AI的多轮交互，分别评估合理赞同与合理质疑，区分知识不足与协作行为失效。",
+      "insight": "20个模型的MedCOBE得分与留出协作准确率Spearman相关为0.820，独立答题准确率为0.409；可借鉴知识控制、双向行为诊断和不同权威/置信度条件。模拟医生与LLM裁判不能代替真实临床验证。",
+      "url": "https://arxiv.org/abs/2612.30989",
+      "code": "",
+      "data": "",
+      "project": "https://medcobe.vercel.app/",
+      "resourceNote": "交互演示页已访问，未核实独立代码与数据。"
+    },
+    {
+      "short": "OPCR",
+      "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+      "org": "中国科学院自动化研究所；中国科学院大学；吉林大学；东南大学；南京大学；蚂蚁集团；湖南大学；Duke University；中国人民大学；南洋理工大学；武汉大学；VinUniversity",
+      "recommended": "2026-12-21",
+      "published": "2026-12-18",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027 接收，未独立核实",
+      "summary": "通过在策略轨迹中的反事实反思及人工核验的记忆使用标注进行强化学习，使执行模型学习如何利用检索到的经验，部署时无需额外反思调用。",
+      "insight": "AgentPoison下Qwen2.5-7B+DPR的ReAct-StrategyQA任务级攻击成功率44.9%降至28.2%，EHRAgent从100%降至19.1%；干净任务准确率并非总是改善。可借鉴记忆可见性与行为影响解耦，但恶意记忆不同于真实偏好不适用。",
+      "url": "https://arxiv.org/abs/2612.30670",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实独立代码及数据。"
+    },
+    {
+      "short": "Consilient Persona Induction",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "org": "Stanford University；Netflix",
+      "recommended": "2026-12-21",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "研究历史行为中的竞争性偏好解释不可辨识问题，利用跨对照情境的一致证据归纳可迁移用户画像。",
+      "insight": "合成餐厅选择与Guardian作者识别较最强基线分别提高13.8和11.1个百分点；1000名流媒体用户的中心化对数概率提升0.165（相对无画像）。可借鉴可区分观测数与反事实偏好构造；依赖不变性假设及私有数据。",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文附录注明公共任务补充代码压缩包，未独立核实文件下载；私有观看数据未公开。"
+    },
+    {
+      "short": "SafeDarwin",
+      "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+      "org": "浙江大学；南洋理工大学；香港中文大学（深圳）",
+      "recommended": "2026-12-21",
+      "published": "2026-12-18",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过带适用及不适用条件的安全策略记忆、成对裁判与锚定演化，避免历史安全反思在新情境中错误复用。",
+      "insight": "MM-SafetyBench++三个骨干上，原本正确回答因记忆被破坏的比例从EchoSafe的8.1%降至3.4%；Qwen2.5-VL-7B上下文正确率94.5对87.9。适合借鉴能力保留与条件化规则；依赖裁判，非个人偏好任务。",
+      "url": "https://arxiv.org/abs/2612.29966",
+      "code": "",
+      "data": "",
+      "project": "https://github.com/EvanWangZ/SafeDarwin",
+      "resourceNote": "GitHub说明页已核实，仓库明确表示实现和评测产物仍待发布，不标为已开源代码。"
+    },
+    {
+      "short": "DuetHarness",
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "org": "香港理工大学（原文明确标注的机构）",
+      "recommended": "2026-12-21",
+      "published": "2026-12-18",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将模型策略和可编辑Harness建模为共同收益博弈，交替训练编辑器与执行策略，并在历史及当前Harness上训练策略。",
+      "insight": "WebShop成功率45.8%，ALFWorld未见任务94.8%，DBBench66.0%；自身初始配置分别22.2%、41.8%、59.0%。可借鉴双向适应、历史版本训练和交替消融；理想纳什均衡不是实际训练收敛保证。",
+      "url": "https://arxiv.org/abs/2612.30014",
+      "code": "https://github.com/wxxv/DuetHarness",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库及训练命令已核实，未独立运行，未核实独立数据下载。"
+    },
+    {
+      "short": "NOCA",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "org": "NVIDIA",
+      "recommended": "2026-12-21",
+      "published": "2026-12-17",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 技术预印本",
+      "summary": "将模型提出行动与外部运行时授权分离，结合权限隔离、证据驱动完成判定、动作状态记录及中断后状态核对。",
+      "insight": "更新后的OSWorld 1.0共360任务平均部分得分90.8%，OSWorld 2.1共108任务部分得分83.0%、完全成功44.4%。适合借鉴独立执行约束和可追溯状态；排行榜跨配置比较及安全覆盖均有限。",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "code": "https://github.com/NVIDIA/NOCA",
+      "data": "",
+      "project": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "resourceNote": "NVIDIA官方研究页及代码仓库已核实；未独立验证所有配置和数据。"
+    },
+    {
+      "short": "KNIT",
+      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "org": "Monash University",
+      "recommended": "2026-12-21",
+      "published": "2026-12-18",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明投稿 ICLR 2027，未核实录用",
+      "summary": "通过语料实体关系图与一次LLM筛选，从候选池进行集合级证据选择，弥补单段相关性排序造成的多跳证据链缺失。",
+      "insight": "五个检索管线和五个语料的25组比较均提高证据链完整率，23组显著；三个Wikipedia语料平均提升10.6–13.7个百分点。可借鉴全必要证据命中率；无法找回候选池外证据，图构建与LLM调用有成本。",
+      "url": "https://arxiv.org/abs/2612.30020",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "正文附录提供实现细节；未核实独立代码和数据链接。"
     }
   ]
 }
