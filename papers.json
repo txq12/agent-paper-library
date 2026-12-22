@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "papers": [
     {
       "short": "HarnessTax",
@@ -2794,6 +2794,154 @@
       "data": "",
       "project": "",
       "resourceNote": "正文附录提供实现细节；未核实独立代码和数据链接。"
+    },
+    {
+      "short": "SafeGate",
+      "title": "Self-Reinforcing Safety Failures in LLM Agents: When Models Confirm Themselves",
+      "org": "Hong Kong University of Science and Technology; Tencent Hy",
+      "published": "2026-12-21",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "提出自我强化安全失败：模型把自己先前的无依据断言当成新的证据；通过来源隔离编码和门控循环安全状态更新缓解。",
+      "insight": "Qwen3-8B 在 Agent-SafetyBench 的自我强化失败子集上，非思考模式安全率31.8%→74.0%，有帮助率95.5%→89.6%；同时安全且有帮助的比例29.2%→64.3%。适合研究来源隔离与长期错误传播，但安全收益并非没有效用代价。",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文给出 SafeGate GitHub 地址，本次网页访问失败；未核实独立数据。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33934"
+    },
+    {
+      "short": "Identity Disclosure",
+      "title": "\"Should I Follow My Heart or Focus on My Career?\": Identity Disclosure Shapes Sycophancy in LLM Personal Advice",
+      "org": "University of Amsterdam; Bocconi University; University of Groningen",
+      "published": "2026-12-21",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "固定建议任务，改变前序身份披露对话，研究个体身份信息对社会谄媚以及防御公平性的影响。",
+      "insight": "真实对话中五个开放权重模型的情感类对话比职业类更易诱发谄媚，两个闭源模型方向相反但校正后不显著；DPO总体缓解强于提示。适合设计身份披露与社会压力的独立对照；非医学任务，真实对话存在混杂。",
+      "code": "https://github.com/Veranep/user-identity-social-sycophancy",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库页面已核实；未核实独立数据下载。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.35209"
+    },
+    {
+      "short": "SMAT",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "org": "Huazhong University of Science and Technology; Microsoft Research Asia; Fudan University",
+      "published": "2026-12-21",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将团队组织权分散给每个成员，动态调整成员活动、规模与共享上下文，支持长程协作任务。",
+      "insight": "ProgramBench 五任务平均隐藏测试通过率73.05%，固定32成员64.14%；总成本1731美元对3051美元。适合动态分工与成本匹配研究；大型任务成本高，不等于二阶递归自我改进。",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称将在 microsoft/SMAT 发布代码，本次未能访问仓库；无已核实独立数据链接。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+      "short": "Tare",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "org": "Independent Researcher; Mohamed bin Zayed University of Artificial Intelligence",
+      "published": "2026-12-18",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1；WSDM 2027 AutoR² Workshop Oral（官方名单核实，非主会）",
+      "summary": "基于实验轨迹审计方法与基线的搜索预算差异，并利用参考调参曲线分离真实方法收益和调参缺口。",
+      "insight": "MovieLens-1M四种推荐器20次搜索可产生2.48–3.20 NDCG@10点的安慰剂增益，审计后距零不超过0.17点；12个正向跨模型族主张仅4个通过。适合等预算基线与自动科研审计；随机搜索参考不能解释全部收益。",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者计划公开代码与原始结果；本次未核实可访问链接。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.31572"
+    },
+    {
+      "short": "GenoAgent Audit",
+      "title": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
+      "org": "Universidad Europea de Madrid; Universidad Europea de Valencia",
+      "published": "2026-12-20",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "审计罕见病基因排序评测中知识库与病例来源的标注重叠，以及同一论文病例之间的统计依赖。",
+      "insight": "1047病例来自415篇文献，73.1%存在标注重叠；无重叠条件下GenoAgent相对两个工具的病例级显著优势在文献聚类检验中消失。适合病例来源隔离、聚类推断与强非LLM基线；候选基因排序不代表真实临床诊断。",
+      "code": "https://github.com/Jangulo7/geno_agent",
+      "data": "",
+      "project": "",
+      "resourceNote": "GitHub 含可再生成评测说明；Zenodo 链接未能访问，未独立下载数据。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.33757"
+    },
+    {
+      "short": "Super-Mem",
+      "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
+      "org": "National University of Defense Technology; Qinghai Normal University",
+      "published": "2026-12-21",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "search"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027 接收，未独立核实",
+      "summary": "通过重叠窗口、关系保持的记忆聚类和结构忠实度评分保留跨主题及时间证据链，并按证据需求补检索。",
+      "insight": "LongMemEval-S GPT-4.1-mini 总体78.6%，Nemori与LightMem(ICLR)均71.0%。可借鉴结构扰动与完整证据检索；普通记忆问答不等于有害个性化防御。",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实独立代码及数据入口。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34056"
+    },
+    {
+      "short": "Epistemic Drift",
+      "title": "When Retrieval Becomes Authority: Measuring and Mitigating Epistemic Drift in Retrieval-Augmented Generation",
+      "org": "University of Rome Tor Vergata",
+      "published": "2026-12-21",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "区分转述来源观点与认可其为事实，以外部参考评估检索诱导的认知立场漂移；提出提示式防御。",
+      "insight": "30个意大利语问题、3个商业助手，污染检索使事实性0.841→0.551，防御后0.767；高风险回答46/90→0/90。评价与防御规则耦合、缺乏人工核验、商业接口不一致，不能据此比较模型本身安全性。",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者声明 arXiv 附件包含固定输出、评分和代码；未独立下载附件，未核实独立仓库。",
+      "recommended": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.34833"
     }
   ]
 }
