@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "recommended": "2026-12-23",
+  "papers": [
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文描述发布CreditBench及标注工具，独立下载入口尚未核实。",
+      "short": "CreditBench",
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "org": "IBM Research AI",
+      "published": "2026-12-21",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "summary": "通过在真实工具执行轨迹的模型调用边界进行分支重放，估计各步骤的状态价值与优势，构建信用分配方法的反事实评测。",
+      "insight": "980条轨迹、2589个标注步骤；已知结果时最佳裁判在其有把握标注的决定性步骤上方向准确率77–79%，但无法准确估计优势幅度。适合借鉴分支评估和置信区间；价值依赖续跑策略与环境可重放性。",
+      "url": "https://arxiv.org/abs/2612.35807"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据下载入口。",
+      "short": "Human-Grounded User Dynamics",
+      "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+      "org": "Ant International（蚂蚁国际）、New York University、NYU Shanghai",
+      "published": "2026-12-22",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "从真实交互提炼六维用户状态和七类动态行为，统一用户模拟、逐轮评价与轨迹训练，揭示仅用最终结果评估的局限。",
+      "insight": "固定任务目标的动态干预使五种Agent成功率下降7.97–14.95个百分点；成功轨迹中71.0–91.8%存在至少一次局部失败。动态轨迹SFT提高成功率6.49–8.80个百分点。适合借鉴配对干预与过程评价；模拟行为不等于真实部署表现。",
+      "url": "https://arxiv.org/abs/2612.36176"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "https://countersign-lab.silly-hake-1405.chatgpt.site/",
+      "resourceNote": "论文项目页可访问；底层SlideTwin可通过https://pypi.org/project/slidetwin/获取，GitHub未能独立访问，未核实完整论文复现包。",
+      "short": "Countersign",
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "org": "University of Virginia、Merck",
+      "published": "2026-12-22",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "summary": "使用SlideTwin记录实际阅片视野，并由独立Harness控制搜索顺序、复核可疑区域及认证阴性判断。",
+      "insight": "CAMELYON17十二个Agent平均平衡准确率由49.3%升至63.7%；交换性假设下宏转移切片错误认证率的95%置信上界为3.8%。适合研究独立证据覆盖核验，不能外推为真实临床安全保证。",
+      "url": "https://arxiv.org/abs/2612.37636"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1；作者标注 ECIR 2027，未独立核实会议状态",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者计划发布分析代码、汇总数据及预声明记录，未核实下载入口。",
+      "short": "Evidence-Ladder RAG",
+      "title": "Are We Done with Multi-Hop RAG? An Evidence-Ladder Audit of Five QA Benchmarks",
+      "org": "Microsoft",
+      "published": "2026-12-21",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust",
+        "harness"
+      ],
+      "summary": "固定阅读模型、逐级增强证据输入，检验五项问答基准是否仍能有效区分多跳检索系统。",
+      "insight": "HotpotQA、NQ和PopQA上最强检索管线相对稠密检索的提升至多3.5 F1；MuSiQue仍有15–17 F1的金标准证据差距。建议设计缺失隐式中间实体的挑战集，并区分检索瓶颈与回答瓶颈；结果受模型和语料约束。",
+      "url": "https://arxiv.org/abs/2612.35738"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据下载入口。",
+      "short": "RHE",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "org": "浙江大学、西湖大学、美团、中国科学院大学",
+      "published": "2026-12-20",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "以独立于实现方式的行为规范连接失败轨迹与Harness修改，使用分层经验记忆保留证据、规范和历史实现关系。",
+      "insight": "在SWE-bench Verified及AppWorld上三种骨干均优于所比方法；共同24亿Token优化预算下留出成功率74.95%，AHE为73.05%。适合区分行为目标与实现并迁移经验；验证集中于两个环境，未证明任意任务泛化。",
+      "url": "https://arxiv.org/abs/2612.33053"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据下载入口。",
+      "short": "Who Is Watching Now",
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "org": "Stevens Institute of Technology、University of Massachusetts Boston",
+      "published": "2026-12-22",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "分析真实Claude Code会话，区分审批的授权功能和用户新增需求、调整方向的功能，研究自动审批如何改变人类监督。",
+      "insight": "88787项任务、1142417次工具调用；437条附文字的拒绝中64%用于调整方案、范围或顺序，只有5%提及危险；调整文本中88%引入先前未说明的要求。适合设计监督与意图澄清机制；观察性数据不能单独建立因果关系。",
+      "url": "https://arxiv.org/abs/2612.36092"
+    },
+    {
+      "recommended": "2026-12-23",
+      "status": "Scientific Reports 同行评审早期在线版本，2026-12-21；首次预印本日期未核实",
+      "code": "",
+      "data": "https://physionet.org/content/mimiciv/3.1/",
+      "project": "",
+      "resourceNote": "期刊注明代码仓库https://github.com/thkim107/nocode_clinical_ai，本次未独立访问成功。MIMIC-IV入口已核实，需授权；另外使用INSPIRE及SyntheticMass。",
+      "short": "CARIS",
+      "title": "Agentic AI framework for hypothesis-to-report clinical research via indirect and secure data access",
+      "org": "Infmedix、Seoul National University、Seoul National University Hospital、Massachusetts General Hospital、Harvard Medical School",
+      "published": "",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "search"
+      ],
+      "summary": "以MCP和人类审批组织临床科研全流程，原始数据保留在机构服务器内，支持研究设计、文献检索、队列构建、建模和报告。",
+      "insight": "三个临床预测任务各运行三次，伦理审查文件人工评价通过率81.8%，最终报告人工清单覆盖率89.3%。适合研究可审计临床科研Harness；样本任务少，未证明长期自我演化或隐私安全的形式保证。",
+      "url": "https://doi.org/10.1038/s41598-026-84877-2"
+    }
+  ]
+}
