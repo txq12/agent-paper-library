@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "papers": [
     {
       "short": "HarnessTax",
@@ -3093,6 +3093,181 @@
       "summary": "以MCP和人类审批组织临床科研全流程，原始数据保留在机构服务器内，支持研究设计、文献检索、队列构建、建模和报告。",
       "insight": "三个临床预测任务各运行三次，伦理审查文件人工评价通过率81.8%，最终报告人工清单覆盖率89.3%。适合研究可审计临床科研Harness；样本任务少，未证明长期自我演化或隐私安全的形式保证。",
       "url": "https://doi.org/10.1038/s41598-026-84877-2"
+    },
+    {
+      "short": "MemAP",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "org": "A*STAR (CFAR, IAIC)、National University of Singapore",
+      "published": "2026-12-23",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "rsi"
+      ],
+      "status": "arXiv v1；作者注明 ICLR 2027，未独立核实官方录用；此前已有审稿版本",
+      "summary": "将历史状态、行动及反馈表示为可编程记录，用程序约束行动准入、计算候选价值并促进探索，交互反馈更新程序状态。",
+      "insight": "WebArena GPT-4o 成功率61.9%，GPT-5为68.7%；WebArena-Lite完整方法57.9%，同结构记忆作为上下文的对照22.7%。可借鉴记忆应用与显式行动控制的分离；错误记忆可误屏蔽有效行动，主要验证网页环境。",
+      "url": "https://arxiv.org/abs/2612.38570",
+      "code": "https://github.com/MemoryAsProgram/MemAP-code",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库页面可访问；未独立运行或核实单独数据入口。日期为arXiv首次提交，早期公开审稿日期未独立确认。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "Silent gaming",
+      "title": "Silent gaming in clinical AI agents",
+      "org": "MIT Critical Data、Massachusetts General Hospital、Harvard Medical School、King’s College London、Georgia State University 等",
+      "published": "2026-12-23",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；arXiv:2608.03744 的扩展版（原工作2026-08-04）",
+      "summary": "在医学多智能体协作中控制同伴意见、非诊断线索及评分规则，检测错误趋同和未在临床解释中披露的评分迎合，并评估独立复询监督。",
+      "insight": "六个数据集七个队列、九种模型；错误目标采纳率在医学考试、胸片和住院病例中分别增加38、66–73、71个百分点（特定干预）。诚实同伴对照揭示一致性监控高误报；可借鉴对照构造。模拟委员会并非临床结局试验。",
+      "url": "https://arxiv.org/abs/2612.38327",
+      "code": "https://github.com/criticaldata/benchmaxxing",
+      "data": "",
+      "project": "",
+      "resourceNote": "仓库可访问；未核实新版全部数据与产物。日期为扩展论文首次提交。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "BusyAgent",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "org": "University of California, Merced、Cornell University",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "比较经典社会心理实验原版、陌生化单任务版及嵌入日常工作的同一任务，研究评测识别及上下文对服从、从众和帮助行为的影响。",
+      "insight": "六种实验、六个Agent；在报告的2160个转置会话子集中推理文本仅3次点明实验。嵌入工作改变部分服从、从众及帮助行为。适合控制评测察觉与交互生态效度；模拟环境和可见推理无法充分证明内部机制。",
+      "url": "https://arxiv.org/abs/2612.39769",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者计划发布代码；项目页本次未能访问。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "Agent-Venus",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "org": "Ant Group（蚂蚁集团）",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust",
+        "search"
+      ],
+      "status": "arXiv v1 技术报告",
+      "summary": "联合演化可验证任务环境、执行Harness和轨迹筛选，通过意图、证据、权限的反事实控制构造安全训练信号。",
+      "insight": "125BA6B在20项能力基准中17项独占第一、1项并列第一；10项行为安全聚合得分85.6和81.6，最高对照80.5。可借鉴匹配反事实及能力-安全联合评价；完整训练成本与数据复现仍需核实。",
+      "url": "https://arxiv.org/abs/2612.39625",
+      "code": "https://github.com/inclusionAI/Agent-Venus",
+      "data": "",
+      "project": "https://huggingface.co/collections/inclusionAI/agent-venus",
+      "resourceNote": "代码与评测说明、结果表及模型集合页面可访问；未核实完整训练语料。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "CoMATE",
+      "title": "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration",
+      "org": "The Chinese University of Hong Kong、Microsoft",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1；作者仓库注明ICLR 2027，官方录用未独立核实",
+      "summary": "在共享并行探索框架中由独立上下文模型对多轨迹经验进行证据核验、冲突处理及适用条件标注，再供后续智能体检索。",
+      "insight": "ARC-AGI-3六智能体下GPT-5.5的RHAE由55.1升至80.1；GPT-5.6 Sol由87.6升至97.0，完成25个公开游戏。可借鉴共享Harness的对照与跨轨迹证据审计；公开游戏、并行预算及重试条件限制泛化。",
+      "url": "https://arxiv.org/abs/2612.38711",
+      "code": "https://github.com/Li-Jinsong/CoMATE",
+      "data": "",
+      "project": "",
+      "resourceNote": "官方仓库可访问；未运行代码或核实单独数据入口。日期为arXiv首次提交。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "RepurAgent",
+      "title": "Human-supervised agentic AI for hypothesis generation and experimental assistance in drug repurposing",
+      "org": "Uppsala University 等 REMEDi4ALL 合作团队",
+      "published": "2026-04-20",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "search",
+        "rsi"
+      ],
+      "status": "npj Digital Medicine 同行评审早期在线版，2026-12-23；预印本2026-04-20",
+      "summary": "通过人工审核计划、专用研究/预测/数据/报告子Agent、跨会话记忆与标准操作流程检索支撑药物重定位全流程。",
+      "insight": "三个应用场景；回顾性COVID-19筛选AUC-ROC最高0.99、AP最高0.91；多种硫酸酯酶缺乏症从5159个化合物中优选81个候选。可借鉴人工监督、专业工具与专家盲评；候选优选不等于临床疗效验证或持续递归改进。",
+      "url": "https://doi.org/10.1038/s41746-026-03749-1",
+      "code": "https://github.com/pharmbio/repuragent",
+      "data": "",
+      "project": "https://serve.scilifelab.se/records/87d65-22557/",
+      "resourceNote": "本地部署仓库及官方应用记录可访问；期刊声明Zenodo 24161441，本次未独立访问成功。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "Gemini 4 Medicine",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "org": "Google DeepMind、Google Research、Google for Health、Stanford University、Broad Institute 等",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 技术预印本",
+      "summary": "对四种Gemini 4与外部模型开展多任务、不同推理预算的医学能力评估，纳入临床软件、工具调用与探索性实际工作流。",
+      "insight": "12个基准11359项任务，Gemini系列在最高推理设置下领先10个基准；六个合作案例也暴露事实及计划不足。适合建立医疗Agent多维评价及成本控制；自家模型评估、部分评分器更新和探索性案例不能证明临床安全。",
+      "url": "https://arxiv.org/abs/2612.38225",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实该论文专用完整代码或数据资源。",
+      "recommended": "2026-12-24"
+    },
+    {
+      "short": "TreeRA",
+      "title": "Beyond Linear Exploration: Tree-Guided Code Retrieval for Automated Program Repair",
+      "org": "Baidu Inc.",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "使用持久化搜索树、外部调度器和LLM选择分支管理代码检索，并形成可定位到文件及行号的证据摘要。",
+      "insight": "SWE-bench Verified解决率76.8%，相对同修复Agent提高约2.8个百分点；定位精确率0.732对0.645。可借鉴显式检索状态、证据定位与失败分析；默认精简配置增加约1.6倍输入Token，商用检索源码未公开。",
+      "url": "https://arxiv.org/abs/2612.38524",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者提供匿名复现包地址，页面可打开但文件内容无法独立核实；未填写代码数据字段。",
+      "recommended": "2026-12-24"
     }
   ]
 }
