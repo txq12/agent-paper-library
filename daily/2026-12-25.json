@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "recommended": "2026-12-25",
+  "papers": [
+    {
+      "short": "ClinEvolve",
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "org": "University of Chicago; Monash University; University of Pennsylvania; Vanderbilt University; Emory University",
+      "recommended": "2026-12-25",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "沙箱中的元智能体同时修改临床决策程序和修复程序，以预设安全门控和版本谱系控制附带退化。",
+      "insight": "2400名患者上治疗指南错误率32.6%降至23.3%；新增错误患者率10.1%，原系统重跑为9.7%。清空历史任务补丁后，演化修复器仍比原修复器多降低3.2个百分点错误率（95% CI 2.2–4.2）。可借鉴重置实验与患者级安全评价；回顾性数据、源阶段计算预算未匹配。",
+      "url": "https://arxiv.org/abs/2612.41292",
+      "code": "",
+      "data": "https://physionet.org/content/mimiciv/3.1/",
+      "project": "",
+      "resourceNote": "MIMIC-IV为需授权的基础数据入口，论文另用MIMIC-CDM；未核实独立实现。"
+    },
+    {
+      "short": "RSIBench",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "org": "University of British Columbia; Vector Institute; UC Berkeley; Caltech; University of Waterloo; Carnegie Mellon University; Google; University of Oxford 等",
+      "recommended": "2026-12-25",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "冻结权重，让每轮接受的Harness修改参与下一轮自我修改，并在密封留出任务上测量递归改进收益。",
+      "insight": "七模型、四领域、100项主实验任务；Claude Opus 5留出收益8.33个百分点，GPT-5.5仅0.55个百分点且Science留出下降8.33个百分点。可借鉴冻结划分及继承式演化协议；不能证明开放式无限递归增长。",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "code": "https://github.com/AgentExams/RSIBench",
+      "data": "https://github.com/AgentExams/RSIBench/tree/main/data",
+      "project": "https://rsigym.org/",
+      "resourceNote": "官方项目和代码仓库可访问；仓库当前任务范围大于论文主实验，复现需固定版本。"
+    },
+    {
+      "short": "ATLAS-Scope",
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "org": "MAIVER, Shanghai",
+      "recommended": "2026-12-25",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "区分记忆内容和行动授权，利用参数级授权凭证约束记忆派生与工具执行，防止授权范围被放大。",
+      "insight": "五模型、两个授权基准的十个评测组合中，平均未授权工具调用成功率0.84%，正常任务成功率95.56%。可借鉴来源与作用权限分离；实验为沙箱模拟，状态同步与规范化仍是部署风险。",
+      "url": "https://arxiv.org/abs/2612.40629",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到可核实的独立代码或数据入口。"
+    },
+    {
+      "short": "Memory in the Last Place",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "org": "PythaLab, Yildiz Technical University",
+      "recommended": "2026-12-25",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "仅在无记忆尝试均未通过测试时使用历史记录进行最后一次尝试，并用预付损失预算控制风险。",
+      "insight": "274个MBPP+与108个HumanEvalFix缺陷函数；较大模型在构造修复记录下相对再试净增0.461个成功函数/失败任务（95% CI 0.346–0.576）。400条离线重放流中预算5将最大净损失限制为4.0，对照30.8。保证依赖正确评价、有界损失及任务独立。",
+      "url": "https://arxiv.org/abs/2612.41406",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实本论文独立复现包；原作者早期仓库并非本篇结果来源。"
+    },
+    {
+      "short": "HandyMem",
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "org": "New Jersey Institute of Technology",
+      "recommended": "2026-12-25",
+      "published": "2026-12-23",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本，审稿中",
+      "summary": "无LLM写入，保留原始对话、规则日期解析、交叉编码器重排及小模型回答，在端侧实现实时记忆。",
+      "insight": "Android、iPhone、Raspberry Pi 5实测；在LoCoMo及留出基准上表现优于至少9/11个本地对照配置。可作为简单记忆基线；主要针对小Reader及问答，未检验个性化风险，不能外推至所有模型。",
+      "url": "https://arxiv.org/abs/2612.39825",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称录用后发布代码、数据及预注册材料，尚未核实公开下载。"
+    },
+    {
+      "short": "TENANT",
+      "title": "TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search",
+      "org": "Microsoft, Bangalore",
+      "recommended": "2026-12-25",
+      "published": "2026-12-23",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1；作者注明EACL 2027 Industry Track接收，未独立核实",
+      "summary": "通过多样性聚类初始化连接器元数据，利用不满意反馈和UCB1持续适应组织术语。",
+      "insight": "五个租户两阶段随机A/B测试；第二阶段动态更新相对静态提取使CTR增加23.8%、不满意率下降34.4%。EnterpriseOps-Gym 649条查询macro-F1为0.81，生产对照0.68。点击不能精确归因到单个描述，累积收益并非直接A/B结果。",
+      "url": "https://arxiv.org/abs/2612.39876",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立实现及生产数据入口。"
+    }
+  ]
+}
