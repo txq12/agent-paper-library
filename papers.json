@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "papers": [
     {
       "short": "HarnessTax",
@@ -3398,6 +3398,136 @@
       "data": "",
       "project": "",
       "resourceNote": "未核实独立实现及生产数据入口。"
+    },
+    {
+      "short": "OphENV",
+      "title": "OphENV: Do VLM Agents Selectively Rely on Real, Imperfect Ophthalmic Diagnostic Tools?",
+      "org": "清华大学深圳国际研究生院",
+      "recommended": "2026-12-26",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "使用真实但不完美的眼科诊断工具及同病例无工具对照，分别测量工具到达、正确输出保留和错误输出恢复。",
+      "insight": "258个专家审核病例；9个模型中8个进入主要分析，错误工具输出后的正确诊断率仅约2–23%，提供关键工具也未解决恢复问题。适合研究证据选择性依赖；条件化对比不是因果估计。",
+      "url": "https://arxiv.org/abs/2612.40861",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "首版于7月完成，已核实arXiv提交日期；未核实公开病例数据和代码。"
+    },
+    {
+      "short": "Ramulus",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "org": "中国科学技术大学",
+      "recommended": "2026-12-26",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "用外部确定性引擎维护研究命题树，将研究路线选择、证明与检查分配给独立Agent，实现跨会话研究延续。",
+      "insight": "作者报告通过两条路线证明平面Delaunay三角剖分的最坏拉伸因子约1.5934986，并展示稠密检索研究。可借鉴结构化研究状态和独立验收；单个长期难题不足以估计普遍成功率，也未验证二阶自我改进。",
+      "url": "https://arxiv.org/abs/2612.41435",
+      "code": "https://github.com/MoGuanlin/Ramulus",
+      "data": "https://github.com/MoGuanlin/Ramulus",
+      "project": "",
+      "resourceNote": "仓库已核实可访问，作者提供代码、证明及验证程序，未独立运行。"
+    },
+    {
+      "short": "MemoraX W1",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "org": "MemoraX AI Team",
+      "recommended": "2026-12-26",
+      "published": "2026-12-22",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 技术报告",
+      "summary": "在Qwen3.5-9B上训练专用结构化记忆写入器，通过两阶段强化学习调节回答质量和记忆长度。",
+      "insight": "三个内部监测集上高效版本的有效输出序列化记忆Token减少52.1%，离线QA均值下降3.13分。适合研究写入收益与压缩代价；私有基准和作者自评限制独立验证。",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "code": "",
+      "data": "",
+      "project": "https://huggingface.co/memoraxai",
+      "resourceNote": "已核实官方组织页面；未核实本报告专属代码、完整模型权重及私有数据下载。"
+    },
+    {
+      "short": "Double Ratchet",
+      "title": "From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?",
+      "org": "AWS Forward Deployed Engineering；HSBC Technology Center",
+      "recommended": "2026-12-26",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "在相同报告与来源下改变核验反馈内容，将错误检测转为可执行证据计算，并检验反馈能否转化为可迁移技能。",
+      "insight": "12份排放报告中，指出错误及修复建议修正0/35，提供计算值修正33/35，结合两者修正35/35；抽象为写作指令未见稳定收益。应区分即时纠错与持久学习，任务范围较窄。",
+      "url": "https://arxiv.org/abs/2612.40515",
+      "code": "",
+      "data": "https://github.com/owid/co2-data",
+      "project": "",
+      "resourceNote": "已核实OWID基础数据入口，非论文完整实验数据；未核实独立复现代码。"
+    },
+    {
+      "short": "Titrate",
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "org": "Singapore Management University；上海交通大学；University of Alberta",
+      "recommended": "2026-12-26",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1；作者标注 ICLR 2027，录用未独立核实",
+      "summary": "通过自适应任务选择、历史Agent误差校准及停止规则，以指定误差容忍度估计完整Benchmark分数，并支持自适应重试。",
+      "insight": "六项基准与六个基线比较，等预算MAE最大降幅30%；4分容忍度下随机划分覆盖率91–97%；重复执行约减少20%。适合降低评测成本，需警惕历史Agent分布变化和有限校准样本。",
+      "url": "https://arxiv.org/abs/2612.40453",
+      "code": "https://github.com/JundaHe/titrate-replication",
+      "data": "https://github.com/JundaHe/titrate-replication",
+      "project": "",
+      "resourceNote": "已核实复现仓库，作者提供响应矩阵及制表文件；未运行。"
+    },
+    {
+      "short": "Same Trace, Opposite Outcomes",
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "org": "Independent Researcher",
+      "recommended": "2026-12-26",
+      "published": "2026-12-24",
+      "grade": "A",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过改变未查询的工具返回值、保持已观察轨迹不变，寻找最终成功但证据不足的反事实案例。",
+      "insight": "24个合成世界中微调后首次正确提交由2增至15；15条成功轨迹中反事实审计标记6条。适合分析成功经验是否值得学习；单一模型、小型合成环境限制泛化。",
+      "url": "https://arxiv.org/abs/2612.40487",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码和数据链接。"
     }
   ]
 }
