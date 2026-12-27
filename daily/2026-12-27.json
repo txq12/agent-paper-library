@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "recommended": "2026-12-27",
+  "papers": [
+    {
+      "short": "State in Plain Words",
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "org": "Shenzhen University",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "交接摘要不仅会遗失信息，还可能改变命题的状态、约束及后续决策。利用360项任务和15种受控变化分析写入和读取机制。",
+      "insight": "单次交接中16.8%出现无依据的命题状态变化；即使查询主题仍可恢复，32.7%的完整记录决策发生翻转。适合评估记忆语用忠实性；缺独立人工标注，主要配置为事后选定。",
+      "url": "https://arxiv.org/abs/2612.40097",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码或数据。"
+    },
+    {
+      "short": "When Should Robot-Use Agents Forget?",
+      "title": "When Should Robot-Use Agents Forget?",
+      "org": "Harbin Institute of Technology, Shenzhen; University of Science and Technology of China",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "从相同机器人状态分支比较保留和清除对话，研究环境变化如何反转历史上下文的效用；提出基于视觉状态变化的主动清除机制。",
+      "insight": "运动中滑落条件下清除历史提升44.3个百分点，完整抓握时下降42.0个百分点，等权平均仅提升1.15个百分点。适合借鉴状态条件化记忆效用的配对实验；主要为模拟抓取任务。",
+      "url": "https://arxiv.org/abs/2612.41181",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "论文提供审计工具地址，但本次未能独立访问，代码字段留空。"
+    },
+    {
+      "short": "EvolvingResearch",
+      "title": "EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?",
+      "org": "Zhejiang University; Ant Group; ZJU-Ant Group Joint Lab of Knowledge Graph; Nankai University",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "用需求图与逐轮评分规则构建150项、543轮深度研究任务，评估需求加深、撤回、方向切换及混合变化。",
+      "insight": "五模型共享ReAct框架；论文中Kimi K3总体78.46分，方向切换的范围合规60.38分。可借鉴动态需求与历史约束的状态管理；预定义用户轨迹和裁判限制生态效度。",
+      "url": "https://arxiv.org/abs/2612.41016",
+      "code": "https://github.com/zjukg/EvolvingResearch",
+      "data": "https://github.com/zjukg/EvolvingResearch",
+      "project": "",
+      "resourceNote": "仓库可访问并提供数据入口与评测实现；未运行。"
+    },
+    {
+      "short": "EdgeCase-EHR",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "org": "Hebrew University of Jerusalem; Allen Institute for AI (Ai2); Microsoft",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "将公开异常病例报告重构为单次住院病历，限制时间泄漏并关联作者临床洞见，评测结局预测和单病例发现。",
+      "insight": "4831份病历与47925条参考洞见；15个LLM评测中，GPT-6.3 Astra脓毒症和任一急性器官衰竭的精确率分别16.7%和20.4%。可借鉴开放医学发现与反馈构建；病例报告存在选择偏差且重构并非真实原始EHR。",
+      "url": "https://arxiv.org/abs/2612.41423",
+      "code": "https://github.com/mika-littor/EdgeCase-EHR",
+      "data": "https://huggingface.co/datasets/mikali/EdgeCase-EHR",
+      "project": "https://tomhoper.github.io/edgecase-ehr/",
+      "resourceNote": "代码、数据及项目页已核实可访问。"
+    },
+    {
+      "short": "Rotus",
+      "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+      "org": "Ewha Womans University",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "medical"
+      ],
+      "status": "arXiv v1；作者注明 AAAI 2027，官方录用未独立核实",
+      "summary": "研究工具使用训练造成的不可回答问题拒答能力退化，使用校准、缺失证据解释及工具效率奖励进行后训练。",
+      "insight": "HARD-X包含231对问题；Metis拒答召回率2.2%升至55.0%，可回答准确率50.2%升至53.3%。可借鉴证据不足与正确拒答的联合评价；医学迁移未验证，部分指标依赖模型裁判。",
+      "url": "https://arxiv.org/abs/2612.40753",
+      "code": "https://github.com/ewha-mmai/rotus",
+      "data": "https://huggingface.co/datasets/hyeminboo/HARD-X",
+      "project": "",
+      "resourceNote": "代码和HARD/HARD-X数据页面可访问，作者标注AAAI 2027但未独立确认录用。"
+    },
+    {
+      "short": "LMG",
+      "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+      "org": "Jinan University; Meta Entropy Extreme Way Artificial Intelligence Technology (Guangzhou) Co., Ltd.",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "A",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过分层作用域组织可执行技能和历史工作流，区分当前适用、长期保留及跨会话提升。",
+      "insight": "LoCoMo四组757题88.5%，LongMemEval-S 500题91.2%；后者全历史参考89.4%。可借鉴经验生命周期；主要结果是问答，无法单独归因于技能作用域，也未证明二阶RSI。",
+      "url": "https://arxiv.org/abs/2612.40671",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立实现及数据链接。"
+    },
+    {
+      "short": "CrossCraft",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "org": "Xi'an Jiaotong University; The Hong Kong University of Science and Technology",
+      "recommended": "2026-12-27",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "研究分别通过安全审查的技能、记忆和工具在联合运行时产生的组合风险，并以受控安全评估验证。",
+      "insight": "48对样本的240次联合运行有122次违规（50.8%），432次对照仅1次违规。提示组件级安全审查不能替代系统级联合评价；受控场景和有限骨干限制泛化。",
+      "url": "https://arxiv.org/abs/2612.41397",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据。"
+    }
+  ]
+}
