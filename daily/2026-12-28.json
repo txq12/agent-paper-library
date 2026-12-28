@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "recommended": "2026-12-28",
+  "papers": [
+    {
+      "short": "Who Grades the Answer?",
+      "title": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+      "org": "Stanford University",
+      "recommended": "2026-12-28",
+      "published": "2026-12-23",
+      "grade": "S",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "研究医学谄媚评测对裁判选择和输出预算的敏感性，采用同一回答的多裁判评分以及配对信念干预。",
+      "insight": "同一700份回答的正确率评分为21.0%–73.9%；256 token下原始模型98.1%回答达到上限。提示独立核验、截断统计和病例配对的重要性；人工复核尚未完成，主实验以小模型为主。",
+      "url": "https://arxiv.org/abs/2612.39972",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码及数据入口。"
+    },
+    {
+      "short": "Certified Escalation",
+      "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+      "org": "Institute of Automation, Chinese Academy of Sciences; Carnegie Mellon University",
+      "recommended": "2026-12-28",
+      "published": "2026-12-24",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "提出从单条线索、成对判断到集合级证书的分级上下文选择，区分选择遗漏与压缩损失。",
+      "insight": "LongMemEval-S的200题子集相对同窗口检索摘要对照准确率0.775升至0.840，150题盲评留出集相对直接摘要0.673升至0.753；另一个120题设置下滚动摘要优于CE。精确查询的次模最优保证不直接适用于LLM裁判或非单调有害记忆。",
+      "url": "https://arxiv.org/abs/2612.41020",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码及数据入口。"
+    },
+    {
+      "short": "RSI-Galaxy",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "org": "KlingAI Research",
+      "recommended": "2026-12-28",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "固定主循环，演化提示、规划、工具、记忆、压缩模块，将多任务高效轨迹蒸馏回通用模型。",
+      "insight": "作者报告训练池覆盖率52.4%升至79.5%，Qwen3.6-27B三个基准平均64.93对比静态pass@4的56.55。需区分外部搜索、蒸馏与改进者自身能力，完整复现资源未核实。",
+      "url": "https://arxiv.org/abs/2612.41368",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码及数据入口。"
+    },
+    {
+      "short": "Harness for Discovery",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "org": "Duke University; University of Minnesota; California Institute of Technology; Red Hat Harness Engineering",
+      "recommended": "2026-12-28",
+      "published": "2026-12-22",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "在统一评价器下对11种科学发现搜索harness、5项任务、2种模型及两种预算维度进行对比。",
+      "insight": "同API成本候选数可相差近20倍，改变预算单位使半数任务模型组合的最优harness改变，换模型使41%的方法对排序反转。建议多骨干、多预算评价；任务与模型覆盖有限。",
+      "url": "https://arxiv.org/abs/2612.36303",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "暂未核实独立公开代码及数据入口。"
+    },
+    {
+      "short": "BenchSage",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "org": "The Hong Kong University of Science and Technology",
+      "recommended": "2026-12-28",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "从1167篇基准论文及仓库中提炼269项技能，使用四角色流程独立审核方案和执行验证。",
+      "insight": "30套基准600项任务、14模型8400次评价；编程和科学发现的分半信度分别为0.67和0.85。自动基准仍需人工领域有效性审计，当前仅验证两个领域。",
+      "url": "https://arxiv.org/abs/2612.40707",
+      "code": "https://github.com/yixuantt/BenchSage",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库已核实可访问；未独立核实单独数据下载。"
+    },
+    {
+      "short": "Permission RL",
+      "title": "Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents",
+      "org": "DRW",
+      "recommended": "2026-12-28",
+      "published": "2026-12-24",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "用配对授权环境刻画仅奖励结果导致的证据核验不足，并利用反事实重放识别有信息价值的检查。",
+      "insight": "DojoGrant上32次调优GRPO训练中8次未稳定检查，插入其他轨迹的检查后未观察到此失败；拒绝授权占比从50%降至5%时五种设置的违规风险均上升。结论依赖模拟权限任务。",
+      "url": "https://arxiv.org/abs/2612.40924",
+      "code": "",
+      "data": "",
+      "project": "https://yannicklimmer.com/perm-rl",
+      "resourceNote": "项目主页已核实；论文所列代码仓库未能独立访问，数据未核实。"
+    }
+  ]
+}
