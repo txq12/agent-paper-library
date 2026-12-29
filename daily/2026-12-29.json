@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "recommended": "2026-12-29",
+  "papers": [
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "原文有代码图标，但未核实独立仓库及数据链接。",
+      "short": "MemSP",
+      "title": "Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone",
+      "org": "Technical University of Munich; LMU Munich & Munich Center for Machine Learning; Zhejiang University; University of Stuttgart; Technical University of Berlin; MIT; EvoX Labs",
+      "published": "2026-12-27",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "summary": "从原始多会话对话训练共享模型的记忆写入、问题生成和求解三种角色，以强化学习联合优化。",
+      "insight": "LoCoMo token F1：Qwen3-4B 29.98→53.15，8B 42.11→54.75；跨基准迁移有收益，但Llama-3.2-3B出现写入崩溃，跨记忆框架增益较小。需独立检验事实忠实性与不当记忆应用。",
+      "url": "https://arxiv.org/abs/2612.43997"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本；原文标注 AAMAS 2027，录用未独立核实",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据链接。",
+      "short": "SkillMonitor",
+      "title": "SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents",
+      "org": "Beijing Institute of Technology; Shanghai Artificial Intelligence Laboratory",
+      "published": "2026-12-28",
+      "grade": "S",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "summary": "从失败轨迹提取技能与适用条件，以轻量交叉编码器逐步筛选技能，并由LLM复核后临时注入。",
+      "insight": "四个基准上相对渐进式披露，Qwen3.5-9B和DeepSeek-V4-Flash宏平均任务完成率相对提升9.4%与3.1%；9B等成本对比提升4.70个百分点。局限是依赖合成适用性标签及裁判。",
+      "url": "https://arxiv.org/abs/2612.44826"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v3 预印本（2026-12-28更新）",
+      "code": "https://github.com/ShuqiLu/LiveGeneBench",
+      "data": "https://huggingface.co/datasets/shuqi/LiveGeneBench",
+      "project": "https://shuqilu.github.io/LiveGeneBench/",
+      "resourceNote": "代码、数据及项目页面均核实可访问；首次收录v3，未逐版本确认改动。",
+      "short": "LiveGeneBench",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "org": "Beijing Academy of Artificial Intelligence; Renmin University of China; Peking University; Beijing Tiantan Hospital, Capital Medical University",
+      "published": "2026-12-21",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "search",
+        "harness",
+        "trust"
+      ],
+      "summary": "以2022至2026年遗传学发现构造71项任务，在限制知识时间范围的沙盒内同时验证目标排序与机制证据。",
+      "insight": "16种系统中最佳系统在需同时满足预测和机制解释的65项任务上通过率53.8%。适合时间切分及机制证据评测；回溯式重发现并非真实前瞻临床验证。",
+      "url": "https://arxiv.org/abs/2612.34691"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据链接。",
+      "short": "Constant Share",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "org": "Harvard University; Massachusetts Institute of Technology; Purdue University",
+      "published": "2026-12-28",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "summary": "在自我改进与部署共享总调用预算时，通过准确率弹性分析分配改进预算，并研究固定比例停止规则。",
+      "insight": "466次测试运行中，4%调用预算规则在六个预算点的平均正确回答数量距事后最佳固定比例不足1%。结论依赖等调用成本、任务分布及理论假设，不应普遍固定为4%。",
+      "url": "https://arxiv.org/abs/2612.45343"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据链接。",
+      "short": "AgentBounds",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "org": "Lancaster University",
+      "published": "2026-12-28",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "summary": "将授权证据获取与执行Agent分离，由独立运行时监控器核验任务级授权。",
+      "insight": "退款实验中286个配对意图的非安全放行比例相差13.3个百分点；实际执行违规会话由9/144降至0/144。同证据二元监控器表现相当，提示证据访问是主要因素；航空取消任务未复现该差距。",
+      "url": "https://arxiv.org/abs/2612.45306"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本",
+      "code": "https://github.com/kauroy1994/Q-PAIR",
+      "data": "",
+      "project": "https://kauroy1994.github.io/Q-PAIR/",
+      "resourceNote": "项目及分析代码仓库可访问，项目页提供汇总结果下载；未核实独立原始数据包。",
+      "short": "Q-PAIR",
+      "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+      "org": "PVX Partners; The University of Alabama",
+      "published": "2026-12-28",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness",
+        "trust"
+      ],
+      "summary": "在动态知识图谱中以未解问题引导后续证据采集，通过共享实体连接不同关系视图完成多跳问答。",
+      "insight": "609篇新闻的配对实验中，自生成问题相对匹配替代问题的后续证据命中优势从2.9提升至7.9个百分点；固定参照图谱后没有明确预测改善。需区分真正学习与选择性证据记录。",
+      "url": "https://arxiv.org/abs/2612.45303"
+    },
+    {
+      "recommended": "2026-12-29",
+      "status": "arXiv v1 预印本",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码及数据链接。",
+      "short": "LiveTrainBench",
+      "title": "LiveTrainBench: Evaluating AI Agents as Online Training Supervisors",
+      "org": "Kaon Labs",
+      "published": "2026-12-28",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "summary": "在固定单次训练计算预算下，评价Agent依据实时训练遥测进行中途干预的能力，支持确定性反事实重放。",
+      "insight": "八项工作负载、12个模型家族、6780余轨迹；最优Agent的观察上限归一化得分88.8%，复合非Agent Oracle为77.1%。频繁浅层干预可能退化；不等同于改进者自身的递归提升。",
+      "url": "https://arxiv.org/abs/2612.44999"
+    }
+  ]
+}
