@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "recommended": "2026-12-30",
+  "papers": [
+    {
+      "short": "Experience Mirage",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "org": "The Hong Kong University of Science and Technology (Guangzhou)（通讯作者单位）",
+      "recommended": "2026-12-30",
+      "published": "2026-12-29",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "区分历史结果、相对反事实基线的行为贡献及当前经验复用效用，发现真实成功经验也可能误导未来决策。",
+      "insight": "审计1572笔交易；1440个配对决策中记忆改善699个、损害704个；当前经验选择仅5/9设置优于无记忆。启发分别验证历史信用与当前适用性；结论依赖市场与反事实基线。",
+      "url": "https://arxiv.org/abs/2612.45911",
+      "code": "https://github.com/AgenticFinLab/Experience-Mirage",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库可访问；未独立核实完整数据包。"
+    },
+    {
+      "short": "Noted, Not Checked",
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "org": "Technical University of Munich; Technical University of Darmstadt; Technische Universität Ilmenau",
+      "recommended": "2026-12-30",
+      "published": "2026-12-27",
+      "grade": "S",
+      "primary": "search",
+      "tags": [
+        "search",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过同伴笔记与引用政策的受控干预，检测历史结论是否抑制主动获取原始证据。",
+      "insight": "七模型核验率从97%降至27%，无引用许可时为51%；使用数据的603次运行中15次采纳错误笔记。可将证据获取与采纳分开评价；模拟任务不等于真实协作。",
+      "url": "https://arxiv.org/abs/2612.43858",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "arXiv附有补充材料；未核实独立代码或数据仓库。"
+    },
+    {
+      "short": "Spine Interventions",
+      "title": "Self-improving AI successfully performs spine interventions",
+      "org": "Johns Hopkins University; Johns Hopkins Medicine",
+      "recommended": "2026-12-30",
+      "published": "2026-12-29",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "rsi",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过物理模拟中的自主试验和轨迹反思优化医学机器人Harness，再直接迁移至离体人体标本。",
+      "insight": "20个留出模拟病例平均配对评分改善0.25；离体23次实验成功率91%。启发独立模拟反馈和跨环境验证；并非活体临床试验或二阶改进证明。",
+      "url": "https://arxiv.org/abs/2612.46970",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "原文称代码和模拟数据将在发表后公开。"
+    },
+    {
+      "short": "MnemBound",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+      "org": "University of Warwick; University of Hertfordshire",
+      "recommended": "2026-12-30",
+      "published": "2026-12-29",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "ACSAC 2026 接收（官方名单核实）；arXiv v1",
+      "summary": "提出跨租户记忆片段各自真实但合成事件不真实的组合错误，并构建边界完整性基准。",
+      "insight": "两种模型共14400条回答；保持边界时0/2400错误，混合边界时2378/2400错误。适合研究事件级来源验证；结果是暴露条件下的风险，不是现实发生率。",
+      "url": "https://arxiv.org/abs/2612.46914",
+      "code": "https://github.com/adi271213/mnembound",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码仓库已访问；作者列出的Zenodo链接未能独立访问。"
+    },
+    {
+      "short": "Agent Change Testing",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "org": "eBay",
+      "recommended": "2026-12-30",
+      "published": "2026-12-28",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "rsi",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "用不修改Agent的负对照及重复运行评估单次前后对比的误判，并提出按任务类型进行序贯检测。",
+      "insight": "28500条评分对话；2个百分点阈值下52–73%无变化对照被误判。模拟的大幅局部退化在较大类别中检出率96–100%。启发分层回归检查；仅两个骨干与零售场景。",
+      "url": "https://arxiv.org/abs/2612.45641",
+      "code": "https://github.com/tanukansalgit/tau2-change-eval",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码与结果仓库已访问；独立Zenodo数据链接未能访问。"
+    },
+    {
+      "short": "AWS Agent Routing",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "org": "Amazon Web Services",
+      "recommended": "2026-12-30",
+      "published": "2026-12-28",
+      "grade": "A",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "search"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "免训练语义检索、交叉编码器重排及LLM选择三级路由，面向千级子Agent。",
+      "insight": "内部1289个Agent、407个专家标注查询；Haiku 4.5达到Opus 4.8级路由表现，模型成本约其10%；公开AgentSearchBench含9759个Agent。可作为简单强基线；私有生产数据不可直接复现。",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实论文专属代码或数据链接。"
+    },
+    {
+      "short": "TitleBridge",
+      "title": "TitleBridge: Recovering Missing Documents for Two-Hop Retrieval with Title Mentions",
+      "org": "Oakland University",
+      "recommended": "2026-12-30",
+      "published": "2026-12-28",
+      "grade": "A",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "利用检索结果中的规范文档标题补充缺失证据，并预留最终检索位置，无需额外训练或LLM。",
+      "insight": "MuSiQue 2363题完整文档召回提高5.80个百分点（95% CI 3.86–8.07）；HotpotQA 492题从86.38%到92.68%。适合拆解候选池覆盖与最终准入；依赖规范标题，三四跳收益有限。",
+      "url": "https://arxiv.org/abs/2612.45681",
+      "code": "https://github.com/YxRicardo/TitleBridge",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码及结果仓库可访问；未独立核实单独数据包。"
+    }
+  ]
+}
