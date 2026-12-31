@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "recommended": "2026-12-31",
+  "papers": [
+    {
+      "short": "EviMap",
+      "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+      "org": "北京大学、中国科学技术大学、东南大学、东京科学大学、新加坡国立大学、深圳大学、比亚迪",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "S",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "使用跨版本任务执行历史记录改进证据，分开评估整体收益和具体失败是否被修复。",
+      "insight": "63个表观修复复测；23个此前从未成功的任务中原Harness复测平均通过率31.9%。相对VERSE中的Meta-Harness，OfficeQA与BrowseComp-Plus平均测试准确率分别提高6.3和8.6个百分点，AppWorld表现相近。每方法三次搜索，跨版本历史可能低估当前基线。",
+      "url": "https://arxiv.org/abs/2612.48915",
+      "code": "https://github.com/EviMap/EviMap",
+      "data": "",
+      "project": "",
+      "resourceNote": "代码页面已访问；原文列出Hugging Face数据集，但本次未能独立访问。"
+    },
+    {
+      "short": "FLEET",
+      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+      "org": "University of New South Wales、DataCruiser、Mohamed Bin Zayed University of Artificial Intelligence、香港科技大学（广州）",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness",
+        "rsi"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "无需训练地选择可共享经验片段，遮蔽依赖原智能体政策的动作及直接结果，并依据可核验失败生成条件规则。",
+      "insight": "Airline政策冲突的112次Qwen试验中，符合来源政策却违反接收者政策的错误由63降至16；示例和规则在11种迁移设置中的10种优于单独使用。仅三种冻结模型和固定练习池，后续步骤可能泄露被遮蔽信息。",
+      "url": "https://arxiv.org/abs/2612.48281",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接"
+    },
+    {
+      "short": "Guideline2Action",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "org": "北京大学、北京大学人民医院、蚂蚁集团",
+      "recommended": "2026-12-31",
+      "published": "2026-12-29",
+      "grade": "A+",
+      "primary": "medical",
+      "tags": [
+        "medical",
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本；作者注明已投稿 Health Data Science",
+      "summary": "构建AMLbench及可执行指南图，将临床发现、决策规则与管理措施分离，并逐阶段评估工具使用。",
+      "insight": "106个推理病例上，图辅助生成的主张覆盖率70.6%，原始生成50.2%，RAG 60.6%。复杂病例管理主张覆盖率仅38.9%。适合借鉴临床流程的阶段级诊断，尚需独立临床验证。",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "code": "https://github.com/Shiyaoa/guideline2action",
+      "data": "",
+      "project": "",
+      "resourceNote": "两处原文代码仓库可访问，另一处为https://github.com/AQ-MedAI/MedicalAiBenchEval；未核实专属数据下载入口。"
+    },
+    {
+      "short": "SAVOR",
+      "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+      "org": "Carnegie Mellon University、独立研究者",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "固定容量下联合评分新旧记忆的全部候选移除操作，用事后任务证据覆盖生成排序监督，在线推断不访问未来。",
+      "insight": "LoCoMo、PersonaMem-v2、PerLTQA分别弥合随机至oracle差距37.8%、39.3%、59.4%，CPU决策8–12毫秒。主要目标为证据覆盖而非有害偏好控制，单步事后监督无法直接等价于长程最优策略。",
+      "url": "https://arxiv.org/abs/2612.48925",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "使用公开基准，作者称代码在发表后发布；本次未核实专属数据包。"
+    },
+    {
+      "short": "SAGA",
+      "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+      "org": "Tulane University、Dolby",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "通过反例生成、历史失败复测、部署后审计及回滚约束智能体自我改进，给出依赖攻击者检测能力的理论保证。",
+      "insight": "合成实验不安全部署轮次0.3%，选定消融24.8%–80.8%；43个编程任务中为5.6%–13.9%，固定测试集27.9%。相对初始系统的安全定义与理想攻击者假设限制外推。",
+      "url": "https://arxiv.org/abs/2612.47508",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接"
+    },
+    {
+      "short": "FrontierScholar",
+      "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
+      "org": "中国科学技术大学、认知智能全国重点实验室",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "离线构建分层学术知识wiki，在线通过命令行遍历研究主题、进展、空白与原始论文。",
+      "insight": "覆盖逾百万篇计算机论文；四个公开基准上作者报告论文搜索召回相对网页搜索提高21%–25%，重新核验后精确率70.8%–76.8%。知识树构建成本、更新滞后和新颖性评价需进一步审查。",
+      "url": "https://arxiv.org/abs/2612.48820",
+      "code": "https://github.com/FrontierScholar/FrontierScholar",
+      "data": "",
+      "project": "https://frontier-scholar.com/",
+      "resourceNote": "代码与公开查询服务均已访问；未核实完整wiki批量数据下载。"
+    },
+    {
+      "short": "Second Look",
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "org": "University of Oklahoma、INRIA",
+      "recommended": "2026-12-31",
+      "published": "2026-12-30",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "arXiv v1 预印本",
+      "summary": "随机操纵工具执行前复查的时机与信息内容，区分错误检测与真正修复。",
+      "insight": "BFCL上在错误调用处仅增加无信息复查提高3个百分点，oracle替换提高39个百分点；实际复查使Qwen3-8B从18.1%到39.3%。静默错误无可靠通用提示，零售域收益不显著。",
+      "url": "https://arxiv.org/abs/2612.48948",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未找到已核实的独立代码及数据链接"
+    }
+  ]
+}
