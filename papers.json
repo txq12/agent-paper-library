@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "papers": [
     {
       "short": "HarnessTax",
@@ -4436,6 +4436,133 @@
       "data": "https://huggingface.co/datasets/surgeai/Newtonometry",
       "project": "https://surgehq.ai/benchmarks/newtonometry",
       "resourceNote": "项目与两项公开任务已核实，未核实独立评测代码"
+    },
+    {
+      "short": "MemOrch",
+      "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+      "org": "Google DeepMind; Saarland University",
+      "recommended": "2027-01-02",
+      "published": "2026-12-28",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "预印本 arXiv v1",
+      "summary": "将记忆利用分为个性化不足、过度个性化、安全与核心质量四轴，采用生成前规划、生成后审查和修订的免训练框架。",
+      "insight": "在三个基准、五个模型上平均失败率下降6.9–18.5个百分点；正文报告过度个性化和安全失败分别平均下降19.6及24.5个百分点。使用基准提供的记忆集合，尚未验证端到端长程效果，完整方案推理成本较高。",
+      "url": "https://arxiv.org/abs/2612.45291",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实专属代码或数据；原文附录提供提示词。"
+    },
+    {
+      "short": "PersonalOSWorld",
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "org": "Tsinghua University",
+      "recommended": "2027-01-02",
+      "published": "2026-12-31",
+      "grade": "S",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "预印本 arXiv v1",
+      "summary": "在跨应用、跨会话的持久真实GUI环境评价个人智能体，结合授权核验、用户模拟及安全否决。",
+      "insight": "46个个人世界、102项任务、8个模型，最高子任务通过率64.7%，整体通过率24.5%。压力分组并非同一任务配对干预，不能直接识别压力的因果效应；模拟用户也有生态效度限制。",
+      "url": "https://arxiv.org/abs/2612.51073",
+      "code": "https://github.com/PersonalOSWorld/PersonalOSWorld",
+      "data": "",
+      "project": "https://personalosworld.github.io/",
+      "resourceNote": "已核实项目和代码仓库；任务定义随仓库提供，未核实独立数据下载。"
+    },
+    {
+      "short": "Silent Influence",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "org": "IIIT Delhi; BITS Pilani (Pragya Lab); Amazon; Meta; Apple",
+      "recommended": "2027-01-02",
+      "published": "2026-12-31",
+      "grade": "A+",
+      "primary": "trust",
+      "tags": [
+        "trust",
+        "harness"
+      ],
+      "status": "预印本 arXiv v1",
+      "summary": "固定待评回答和评分规则，仅改变先前互动评价的描述，研究社会历史信息如何影响模型裁判及其解释。",
+      "insight": "234个任务、四个裁判模型；低历史评分使平均94%的配对任务得分下降，98.4%的理由未承认历史评价信息。激活干预支持部分因果贡献，但不代表真实长期记忆或医学场景已得到验证。",
+      "url": "https://arxiv.org/abs/2612.51184",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实独立代码与数据。"
+    },
+    {
+      "short": "Verifier²",
+      "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "org": "Gradient Network; Lehigh University",
+      "recommended": "2027-01-02",
+      "published": "2026-12-31",
+      "grade": "A+",
+      "primary": "harness",
+      "tags": [
+        "harness",
+        "trust",
+        "rsi"
+      ],
+      "status": "预印本 arXiv v1",
+      "summary": "构建两阶段评测审计智能体，先用已知缺陷校准审计能力，再分析15个基准的评分缺陷及排行榜敏感性。",
+      "insight": "已知缺陷检出率70%，简单提示51%；严重缺陷标记率17%–96%，但实际更换评分器的复评没有证实反事实分数变化。适合作为评测有效性审计参考，模型判定并非真值。",
+      "url": "https://arxiv.org/abs/2612.50941",
+      "code": "",
+      "data": "",
+      "project": "https://github.com/bbsngg/verifier2",
+      "resourceNote": "仓库可访问，标注代码和数据即将发布；未认定已开源复现。"
+    },
+    {
+      "short": "EvoCost",
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "org": "Renmin University of China; ByteDance",
+      "recommended": "2027-01-02",
+      "published": "2026-12-31",
+      "grade": "A+",
+      "primary": "rsi",
+      "tags": [
+        "rsi",
+        "harness"
+      ],
+      "status": "预印本 arXiv v1",
+      "summary": "从历史执行轨迹重建依赖关系，定位可跳过、合并或重定向的交互，并通过分阶段验证将节省机会写入Harness。",
+      "insight": "四个基准与三个骨干的12种设置平均推理成本下降22.7%，其中10种性能维持或提高。单一骨干下估计192–411项后续任务收回演化API成本，依赖任务分布稳定且不含人力硬件成本。",
+      "url": "https://arxiv.org/abs/2612.50163",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "未核实专属代码及数据。"
+    },
+    {
+      "short": "GainRank",
+      "title": "GainRank: Marginal-Gain Reranking for Deep-Research Agents",
+      "org": "The University of Queensland; Keenable.ai",
+      "recommended": "2027-01-02",
+      "published": "2026-12-30",
+      "grade": "A+",
+      "primary": "search",
+      "tags": [
+        "search",
+        "harness"
+      ],
+      "status": "预印本 arXiv v1（审稿中）",
+      "summary": "以文档对主问题的相关性和历史访问证据的覆盖程度构建边际增益监督，训练轻量交叉编码重排序器。",
+      "insight": "四个初检索器下相对无重排序基线，InfoSeek-Eval及BrowseComp-Plus准确率平均增加7.0及8.0个百分点；降低搜索步数。候选独立评分不显式建模同轮候选之间的冗余，信息增益不等同于决策效用。",
+      "url": "https://arxiv.org/abs/2612.49492",
+      "code": "",
+      "data": "",
+      "project": "",
+      "resourceNote": "作者称将发布代码和模型；当前未核实下载入口。"
     }
   ]
 }
